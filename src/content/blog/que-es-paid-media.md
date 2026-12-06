@@ -117,7 +117,7 @@ Por eso, con presupuestos ajustados suele ser mejor **concentrarse en un solo ca
 
 **¿Paid media es lo mismo que SEM?** No exactamente. El SEM se refiere a la publicidad en buscadores (Google Ads, Microsoft Ads). El paid media es un concepto más amplio que incluye también redes sociales, programática, asistentes de IA y cualquier otro espacio publicitario pagado.
 
-**¿Qué diferencia hay entre paid media y paid social?** El paid social es la parte del paid media que se hace en redes sociales: Meta Ads, TikTok Ads, LinkedIn Ads o Pinterest Ads.
+**¿Qué diferencia hay entre paid media y paid social?** El paid social es la parte del paid media que se hace en redes sociales: Meta Ads, TikTok Ads, LinkedIn Ads o Pinterest Ads. La mayor parte de la inversión suele ir a Facebook e Instagram, que es lo que gestiona una [agencia de Facebook Ads](/agencia-meta-ads/).
 
 **¿El paid media sirve para empresas pequeñas?** Sí, siempre que el presupuesto se concentre en el canal con más intención de compra y la medición esté bien montada. No hace falta estar en todas las plataformas.
 
