@@ -2,7 +2,7 @@
 title: "Cuánto cuesta anunciarse en ChatGPT: datos reales de una campaña en España"
 seoTitle: "Cuánto cuesta anunciarse en ChatGPT: datos reales | Fluxxo"
 seoDescription: "Datos reales de una campaña de ChatGPT Ads en España: CPC de 0,80–1€, CPM de 15–20€ y CTR de hasta el 3%. Qué significan y qué mueve el coste."
-excerpt: "CPC de 0,80–1€, CPM de 15–20€ y CTR de hasta el 3%: estos son los datos reales de una de nuestras primeras campañas de ChatGPT Ads en España, en el sector inmobiliario. Te explicamos qué significan y qué mueve el coste."
+excerpt: "CPC de 0,80–1€, CPM de 15–20€ y CTR de hasta el 3%: estos son los datos reales de una campaña de ChatGPT Ads en España, en el sector inmobiliario. Te explicamos qué significan y qué mueve el coste."
 category: "ChatGPT Ads"
 image: "/blog/cuanto-cuesta-anunciarse-en-chatgpt.jpg"
 imageAlt: "Cuánto cuesta anunciarse en ChatGPT: datos reales"
@@ -12,7 +12,7 @@ featured: false
 draft: false
 ---
 
-**En una de nuestras primeras campañas de ChatGPT Ads en España, en el sector inmobiliario, el CPC estuvo entre 0,80 y 1€, el CPM entre 15 y 20€ y el CTR entre el 1,8% y casi el 3%.** Con algo más de 4.000€ de inversión conseguimos 56 conversiones, lo que supone unos 71€ por conversión.
+**En una campaña real de ChatGPT Ads en España, del sector inmobiliario, el CPC estuvo entre 0,80 y 1€, el CPM entre 15 y 20€ y el CTR entre el 1,8% y casi el 3%.** Con algo más de 4.000€ de inversión, la campaña consiguió 56 conversiones, lo que supone unos 71€ por conversión.
 
 Son datos de una campaña concreta y de un canal que acaba de nacer, así que tómalos como referencia, no como promesa. Pero hoy casi nadie publica cifras reales de ChatGPT Ads en España, y creemos que son útiles para quien está pensando en probarlo.
 

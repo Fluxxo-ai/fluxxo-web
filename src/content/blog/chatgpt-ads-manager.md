@@ -14,7 +14,7 @@ draft: false
 
 **Para anunciarte en ChatGPT hay que crear una cuenta en Ads Manager (ads.openai.com) con tu usuario de OpenAI, añadir una tarjeta de empresa para la facturación y completar la verificación del negocio.** Después se crea la campaña en tres niveles (campaña, grupo de anuncios y anuncio), se envía a revisión y, cuando se aprueba, empieza a publicarse con un presupuesto mínimo de 15 € al día en euros.
 
-Ads Manager es la herramienta de autoservicio de OpenAI para comprar publicidad en ChatGPT. En España funciona desde septiembre de 2026 y cambia a menudo, así que en esta guía te explicamos cómo está hoy, qué datos te va a pedir y qué ajustes conviene revisar antes de gastar el primer euro. Si aún no tienes claro qué es este canal, empieza por nuestra [guía de ChatGPT Ads](/blog/chatgpt-ads/).
+Ads Manager es la herramienta de autoservicio de OpenAI para comprar publicidad en ChatGPT. En España los anuncios se muestran desde el [24 de agosto de 2026](https://www.xataka.com/robotica-e-ia/oficial-chatgpt-anuncios-llegara-a-espana-proximo-lunes-24-agosto) y el autoservicio de Ads Manager está abierto [desde el 31 de agosto](https://soycarlosgonzalez.com/actualidad/chatgpt-ads-autoservicio-europa/). La herramienta cambia a menudo, así que en esta guía te explicamos cómo está hoy, qué datos te va a pedir y qué ajustes conviene revisar antes de gastar el primer euro. Si aún no tienes claro qué es este canal, empieza por nuestra [guía de ChatGPT Ads](/blog/chatgpt-ads/).
 
 ## ¿Qué es ChatGPT Ads Manager?
 
@@ -39,7 +39,7 @@ Tenlo preparado antes de abrir la cuenta. Te ahorrará idas y vueltas con las re
 | Tarjeta de empresa del mismo país que la sociedad | Método de pago; con una tarjeta de otro país puede fallar |
 | Logo cuadrado y nombre de marca | Es lo que verá el usuario junto al anuncio |
 | Página de destino concreta (servicio o producto) | El anuncio lleva a una URL, mejor que no sea la portada |
-| Web accesible para los robots de OpenAI | La URL no puede bloquear a OAI-AdsBot ni a OAI-SearchBot |
+| Web accesible para los robots de OpenAI | La URL no puede bloquear a OAI-AdsBot ni a OAI-SearchBot ([ayuda de OpenAI](https://help.openai.com/es-419/articles/20001212)) |
 | Píxel de OpenAI, si vas a optimizar por conversiones | Sin él, la campaña solo puede aprender de clics |
 
 El último punto se olvida a menudo: si tu `robots.txt` o tu cortafuegos bloquean los robots de OpenAI, el anuncio se puede rechazar aunque esté bien escrito.
@@ -48,7 +48,7 @@ El último punto se olvida a menudo: si tu `robots.txt` o tu cortafuegos bloquea
 
 1. **Entra en ads.openai.com** e inicia sesión con tu cuenta de OpenAI (la misma de ChatGPT) o crea una nueva.
 2. **Elige cómo empezar.** Puedes poner la URL de tu web para que Ads Manager te proponga un primer anuncio y una primera campaña, o saltar ese paso e ir directamente al panel.
-3. **Revisa país, moneda y zona horaria.** Es el ajuste más importante del alta: según OpenAI, **no se pueden cambiar después de crear la cuenta**. Para un negocio en España: España, euro y la hora peninsular (o la de Canarias si operas desde allí).
+3. **Revisa país, moneda y zona horaria.** Es el ajuste más importante del alta: según [la ayuda de OpenAI](https://help.openai.com/en/articles/20001213-ads-manager-account-setup), **no se pueden cambiar después de crear la cuenta**. Para un negocio en España: España, euro y la hora peninsular (o la de Canarias si operas desde allí).
 4. **Rellena los nombres.** Ads Manager distingue tres:
    - *Nombre de la cuenta*: solo lo ves tú dentro del panel.
    - *Nombre de marca*: es el que aparece con tus anuncios en ChatGPT.
@@ -63,7 +63,7 @@ Si eres una agencia o gestionas varias marcas, crea una cuenta por anunciante. C
 Ninguna campaña se publica sin estos dos pasos:
 
 - **Facturación.** En *Billing* añades la tarjeta y el perfil de facturación (razón social, dirección y email para las facturas). El cobro se hace a posteriori, cuando el gasto llega a un umbral que empieza bajo y sube a medida que los pagos se completan. Al añadir la tarjeta puede aparecer una retención temporal en el banco que tarda unos días en desaparecer.
-- **Verificación de la empresa.** OpenAI comprueba que el negocio existe, que el sector puede anunciarse y que el dominio es correcto. Según las guías publicadas, puede tardar hasta 7 días hábiles, así que conviene hacerla antes de tener la campaña lista, no después.
+- **Verificación de la empresa.** OpenAI comprueba que el negocio existe, que el sector puede anunciarse y que el dominio es correcto. Según [guías de terceros](https://www.gptadsai.com/guides/ads-manager-account-setup) (OpenAI no publica un plazo en su ayuda), puede tardar hasta 7 días hábiles, así que conviene hacerla antes de tener la campaña lista, no después.
 
 En *Settings > Users* puedes invitar al equipo con tres roles: administrador (acceso completo), miembro (crea y gestiona campañas) y lector (solo consulta). Si trabajas con una agencia, lo normal es darle rol de miembro o de administrador en tu cuenta en lugar de compartir contraseñas.
 
@@ -75,11 +75,11 @@ La campaña es el primer nivel y fija el objetivo, el presupuesto, las fechas y 
 | --- | --- | --- |
 | Objetivo | Alcance (CPM), Clics (CPC) o Conversiones | El objetivo no se puede cambiar después; hay que crear otra campaña |
 | Cobro en campañas de conversiones | Por clic (oCPC) o por impresiones (oCPM) | No se paga por conversión, sino por clic o por mil impresiones |
-| Presupuesto | Diario o total de campaña | Mínimo de 15 € al día en euros. El diario se reparte como media semanal: un día puede gastar hasta el doble |
+| Presupuesto | Diario o total de campaña | [Mínimo de 15 € al día](https://help.openai.com/en/articles/20001210) en euros. El diario se reparte como media semanal: un día puede gastar hasta el doble |
 | Fechas | Inicio y fin | Para que se publique, las fechas tienen que incluir el día de hoy |
 | Ubicación | Países y, según el país, regiones, ciudades o códigos postales | Algunas cuentas nuevas solo pueden anunciarse en su propio país |
 | Dispositivos | App y web de Android e iOS, y web de escritorio | Por defecto están todos |
-| Audiencias propias | Incluir o excluir listas | Para incluir hacen falta 25.000 usuarios. OpenAI desaconseja usarlas en campañas dirigidas al Espacio Económico Europeo y Suiza |
+| Audiencias propias | Incluir o excluir listas | Para incluir hacen falta [25.000 usuarios](https://help.openai.com/en/articles/20001210). OpenAI desaconseja usarlas en campañas dirigidas al Espacio Económico Europeo y Suiza |
 
 Dos detalles prácticos:
 
@@ -90,10 +90,10 @@ Dos detalles prácticos:
 
 En ChatGPT no hay palabras clave. Lo que decide en qué conversaciones puede salir tu anuncio es, sobre todo, cómo organizas los grupos de anuncios y qué **sugerencias de contexto** (*context hints*) escribes en cada uno.
 
-- **Un grupo por tema o necesidad.** OpenAI pone el ejemplo de un fontanero con un grupo para urgencias y otro para mantenimiento: el mismo negocio, dos necesidades distintas. Si dos servicios necesitan otro mensaje u otra página de destino, van en grupos separados.
+- **Un grupo por tema o necesidad.** [OpenAI pone el ejemplo](https://help.openai.com/es-419/articles/20001211) de un fontanero con un grupo para urgencias y otro para mantenimiento: el mismo negocio, dos necesidades distintas. Si dos servicios necesitan otro mensaje u otra página de destino, van en grupos separados.
 - **Sugerencias de contexto concretas.** Son frases en lenguaje natural que describen qué ofreces, a quién y cuándo es útil. "Gestoría para autónomos que facturan menos de 60.000 € y quieren delegar los trimestres" da mucha más información que "gestoría". No son palabras clave de coincidencia exacta ni garantizan que el anuncio salga en esas conversaciones, pero ayudan al sistema a entender tu oferta.
 
-En el grupo de anuncios también se elige la **estrategia de puja**. Desde el 9 de noviembre de 2026 hay tres opciones para campañas nuevas:
+En el grupo de anuncios también se elige la **estrategia de puja**. Desde el 9 de noviembre de 2026 hay tres opciones para campañas nuevas, según la [ayuda de OpenAI sobre pujas](https://help.openai.com/en/articles/20001634):
 
 | Estrategia | Cuándo usarla |
 | --- | --- |
@@ -108,7 +108,7 @@ Las antiguas pujas máximas (Max Bid y Max CPC) se retiran el 1 de enero de 2027
 Cada anuncio tiene un título, un texto, una o varias imágenes y una URL de destino. Hay dos formatos en las campañas estándar:
 
 - **Una sola imagen.**
-- **Varias imágenes**, de 4 a 6 cuadradas (1:1) que llevan a la misma URL. Está en beta abierta desde el 26 de octubre de 2026 y su única llamada a la acción por ahora es "Más información".
+- **Varias imágenes**, de 4 a 6 cuadradas (1:1) que llevan a la misma URL. Está en [beta abierta desde el 26 de octubre de 2026](https://help.openai.com/es-419/articles/20001212) y su única llamada a la acción por ahora es "Más información".
 
 OpenAI no publica límites de caracteres cerrados y habla de longitudes recomendadas. Como referencia, guías como la de Acumbamail sitúan el título en torno a 50 caracteres y el texto en torno a 100, con cortes antes en algunos móviles. Por eso conviene poner lo importante al principio.
 
@@ -147,11 +147,11 @@ Ya en marcha:
 
 ## Preguntas frecuentes
 
-**¿Se puede usar ChatGPT Ads Manager desde España?** Sí. España está entre los países disponibles desde el lanzamiento europeo de agosto de 2026, y la cuenta se puede abrir con una empresa española y pagar en euros.
+**¿Se puede usar ChatGPT Ads Manager desde España?** Sí. Los anuncios se ven en España desde el 24 de agosto de 2026 y el autoservicio de Ads Manager está abierto desde el 31 de agosto. La cuenta se puede abrir con una empresa española y pagar en euros.
 
-**¿Cuál es el presupuesto mínimo?** 15 € al día en campañas con facturación en euros. En Latinoamérica el mínimo depende de la moneda: por ejemplo, 150 pesos mexicanos o 10.000 pesos colombianos al día.
+**¿Cuál es el presupuesto mínimo?** 15 € al día en campañas con facturación en euros, según la [ayuda de OpenAI](https://help.openai.com/en/articles/20001210). En Latinoamérica el mínimo depende de la moneda: por ejemplo, 150 pesos mexicanos o 10.000 pesos colombianos al día.
 
-**¿Cuánto tarda en aprobarse una cuenta?** La verificación de la empresa puede llevar hasta 7 días hábiles. Si un anuncio lleva más de 7 días pendiente de revisión, lo recomendable es contactar con el soporte de OpenAI.
+**¿Cuánto tarda en aprobarse una cuenta?** Según guías de terceros, la verificación de la empresa puede llevar hasta 7 días hábiles; OpenAI no publica un plazo. Si un anuncio lleva más de 7 días pendiente de revisión, lo recomendable es contactar con el soporte de OpenAI.
 
 **¿Puedo elegir palabras clave como en Google Ads?** No. La relevancia se basa en el contexto de la conversación, y lo que tú aportas son los grupos de anuncios, las sugerencias de contexto, los anuncios y la página de destino.
 
@@ -163,4 +163,4 @@ Ya en marcha:
 
 ¿Prefieres no montarlo desde cero? En [Fluxxo](/) configuramos campañas de [ChatGPT Ads](/chatgpt-ads/) para empresas y agencias de España y Latinoamérica: alta de la cuenta, verificación, estructura de grupos y sugerencias de contexto, píxel y seguimiento semanal. Trabajamos en Ads Manager desde septiembre de 2026, así que te ahorramos la curva de aprendizaje.
 
-**Fuentes:** [Ayuda de OpenAI: configuración de la cuenta de Ads Manager](https://help.openai.com/en/articles/20001213-ads-manager-account-setup) · [Ayuda de OpenAI: inicio rápido, lanza tu primera campaña](https://help.openai.com/es-419/articles/20001224) · [Ayuda de OpenAI: crear campañas](https://help.openai.com/en/articles/20001210) · [Ayuda de OpenAI: grupos de anuncios y sugerencias de contexto](https://help.openai.com/es-419/articles/20001211) · [Ayuda de OpenAI: crear anuncios](https://help.openai.com/es-419/articles/20001212) · [Ayuda de OpenAI: estrategias de puja](https://help.openai.com/en/articles/20001634) · [Acumbamail: guía de ChatGPT Ads Manager](https://acumbamail.com/blog/chatgpt-ads-manager/) · [GPT Ads AI: configuración de la cuenta de Ads Manager](https://www.gptadsai.com/guides/ads-manager-account-setup)
+**Fuentes:** [Xataka: anuncios en ChatGPT en España desde el 24 de agosto](https://www.xataka.com/robotica-e-ia/oficial-chatgpt-anuncios-llegara-a-espana-proximo-lunes-24-agosto) · [Carlos González: autoservicio de ChatGPT Ads en Europa](https://soycarlosgonzalez.com/actualidad/chatgpt-ads-autoservicio-europa/) · [Ayuda de OpenAI: configuración de la cuenta de Ads Manager](https://help.openai.com/en/articles/20001213-ads-manager-account-setup) · [Ayuda de OpenAI: inicio rápido, lanza tu primera campaña](https://help.openai.com/es-419/articles/20001224) · [Ayuda de OpenAI: crear campañas](https://help.openai.com/en/articles/20001210) · [Ayuda de OpenAI: grupos de anuncios y sugerencias de contexto](https://help.openai.com/es-419/articles/20001211) · [Ayuda de OpenAI: crear anuncios](https://help.openai.com/es-419/articles/20001212) · [Ayuda de OpenAI: estrategias de puja](https://help.openai.com/en/articles/20001634) · [Acumbamail: guía de ChatGPT Ads Manager](https://acumbamail.com/blog/chatgpt-ads-manager/) · [GPT Ads AI: configuración de la cuenta de Ads Manager](https://www.gptadsai.com/guides/ads-manager-account-setup)

@@ -8,7 +8,7 @@ image: "/blog/chatgpt-ads.jpg"
 imageAlt: "Qué es ChatGPT Ads y cómo anunciarse en ChatGPT"
 readTime: "7 min de lectura"
 pubDate: 2026-10-28
-updatedDate: 2026-11-15
+updatedDate: 2026-12-06
 featured: true
 draft: false
 ---
@@ -35,7 +35,7 @@ OpenAI ha ido abriendo la publicidad por fases a lo largo de 2026:
 | 24 de agosto de 2026 | Llegada a 31 países europeos, entre ellos España |
 | 21 de octubre de 2026 | Ampliación a 89 países, entre ellos Argentina, Chile, Colombia y Perú |
 | 26 de octubre de 2026 | Anuncios con varias imágenes, en beta abierta |
-| 5 de noviembre de 2026 | Nuevo sistema de pujas: Target CPA y Target CPC |
+| 9 de noviembre de 2026 | Nuevo sistema de pujas: Target CPA y Target CPC (anunciado el 5 de noviembre) |
 
 Para una marca española es una buena noticia doble: puede anunciarse en España y, con la misma estrategia, en buena parte de Latinoamérica.
 
@@ -72,7 +72,7 @@ Bien hecho, esto permite una segmentación muy fina por intención. Mal hecho (d
 
 La plataforma empezó vendiendo por **CPM** (coste por mil impresiones) y en mayo de 2026 añadió el **CPC** (coste por clic). En el piloto de Estados Unidos, el CPM de partida fue de 60 dólares.
 
-El cambio más reciente llegó el 5 de noviembre: las campañas nuevas pujan con **Target CPA** (un coste objetivo por conversión) o **Target CPC** (un coste objetivo por clic), y las antiguas pujas máximas desaparecen. Las campañas que ya estaban activas pasarán automáticamente al nuevo sistema el 1 de enero de 2027. Para usar Target CPA hace falta medir conversiones con el píxel de OpenAI o con su API de conversiones. En España, los costes que hemos visto han sido bastante más bajos: los contamos con detalle en [cuánto cuesta anunciarse en ChatGPT](/blog/cuanto-cuesta-anunciarse-en-chatgpt/).
+El cambio más reciente se aplica desde el [9 de noviembre](https://help.openai.com/en/articles/20001634): las campañas nuevas pujan con **Target CPA** (un coste objetivo por conversión) o **Target CPC** (un coste objetivo por clic), y las antiguas pujas máximas desaparecen. Las campañas que ya estaban activas pasarán automáticamente al nuevo sistema el 1 de enero de 2027. Para usar Target CPA hace falta medir conversiones con el píxel de OpenAI o con su API de conversiones. En España, los costes que hemos visto han sido bastante más bajos: los contamos con detalle en [cuánto cuesta anunciarse en ChatGPT](/blog/cuanto-cuesta-anunciarse-en-chatgpt/).
 
 ## Cómo anunciarse en ChatGPT paso a paso
 
@@ -116,7 +116,7 @@ No son excluyentes. Lo que mejor funciona es usar [Google Ads](/agencia-google-a
 
 **¿Qué formatos de anuncio hay en ChatGPT?** El formato principal es un bloque patrocinado bajo la respuesta, separado de ella. Desde octubre de 2026 también hay anuncios con varias imágenes, en beta abierta, y OpenAI está probando tarjetas más grandes.
 
-**¿Cómo se puja en ChatGPT Ads?** Desde el 5 de noviembre de 2026, las campañas nuevas usan Target CPA (coste objetivo por conversión) o Target CPC (coste objetivo por clic). Las campañas anteriores pasan a este sistema el 1 de enero de 2027.
+**¿Cómo se puja en ChatGPT Ads?** Desde el 9 de noviembre de 2026, las campañas nuevas usan Target CPA (coste objetivo por conversión) o Target CPC (coste objetivo por clic). Las campañas anteriores pasan a este sistema el 1 de enero de 2027.
 
 ---
 
