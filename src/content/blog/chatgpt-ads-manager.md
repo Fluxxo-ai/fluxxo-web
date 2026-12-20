@@ -101,7 +101,7 @@ En el grupo de anuncios también se elige la **estrategia de puja**. Desde el 9 
 | CPC objetivo (Target CPC) | Campañas de clics en las que quieres mantener un coste medio por clic |
 | CPA objetivo (Target CPA) | Campañas de conversiones con un coste por lead o por venta de referencia |
 
-Las antiguas pujas máximas (Max Bid y Max CPC) se retiran el 1 de enero de 2027. Ten en cuenta que los objetivos de coste son **medias, no topes**: en una subasta concreta el sistema puede pujar por encima o por debajo. Si los fijas demasiado bajos, la campaña puede gastar muy poco. Para tener una idea de precios reales, en nuestro artículo sobre [cuánto cuesta anunciarse en ChatGPT](/blog/cuanto-cuesta-anunciarse-en-chatgpt/) compartimos los datos de una campaña en España.
+Las antiguas pujas máximas (Max Bid y Max CPC) se retiran en las campañas existentes la semana del 4 de enero de 2027 (lo detallamos en [pujas en ChatGPT Ads](/blog/pujas-chatgpt-ads/)). Ten en cuenta que los objetivos de coste son **medias, no topes**: en una subasta concreta el sistema puede pujar por encima o por debajo. Si los fijas demasiado bajos, la campaña puede gastar muy poco. Para tener una idea de precios reales, en nuestro artículo sobre [cuánto cuesta anunciarse en ChatGPT](/blog/cuanto-cuesta-anunciarse-en-chatgpt/) compartimos los datos de una campaña en España.
 
 ## Paso 5: crear los anuncios
 
