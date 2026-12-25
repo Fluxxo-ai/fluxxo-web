@@ -1,0 +1,357 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+import FAQ from '../components/FAQ.astro';
+
+const faqs = [
+  {
+    "q": "¿Qué es LinkedIn Ads?",
+    "a": "Es la plataforma publicitaria de LinkedIn. Permite mostrar anuncios a profesionales segmentados por cargo, función, sector, tamaño de empresa, empresa concreta y otros datos de su perfil, dentro del feed, la mensajería y otras zonas de LinkedIn."
+  },
+  {
+    "q": "¿Cuánto cuesta una agencia de LinkedIn Ads?",
+    "a": "Trabajamos con un fee de gestión sobre la inversión publicitaria, sin permanencias. La inversión en LinkedIn va aparte y la pagas directamente a la plataforma. En la propuesta te lo detallamos para tu caso."
+  },
+  {
+    "q": "¿Cuánto cuesta anunciarse en LinkedIn?",
+    "a": "Depende de la audiencia, la competencia y el formato. En general, LinkedIn tiene un coste por clic más alto que otras redes porque su segmentación profesional es más precisa. Por eso conviene medir el coste por lead cualificado y no solo por clic."
+  },
+  {
+    "q": "¿Cuándo conviene LinkedIn Ads en lugar de Google Ads o Meta Ads?",
+    "a": "Cuando vendes a empresas, tus clientes ideales se definen por cargo o sector y el valor de cada cliente justifica un coste por lead más alto. Google Ads capta a quien ya está buscando tu servicio y Meta Ads suele rendir mejor en B2C o con tickets más bajos. Lo habitual es combinarlos."
+  },
+  {
+    "q": "¿Qué son los Lead Gen Forms de LinkedIn?",
+    "a": "Son formularios nativos de LinkedIn que se rellenan con los datos del perfil del usuario, para que el lead no tenga que salir de la plataforma ni escribir sus datos. Suelen facilitar la conversión, aunque conviene añadir preguntas de filtro para mantener la calidad de los contactos."
+  },
+  {
+    "q": "¿Se puede segmentar por empresas concretas?",
+    "a": "Sí. LinkedIn permite subir una lista de empresas objetivo (account-based marketing) y combinarla con filtros de cargo o función para llegar a las personas que importan dentro de cada cuenta."
+  },
+  {
+    "q": "¿Hacéis las creatividades?",
+    "a": "Nos centramos en la estrategia, la configuración y la optimización de campañas. Trabajamos con tus creatividades o con tu equipo creativo, y te indicamos qué formatos y mensajes probar."
+  },
+  {
+    "q": "¿Solo trabajáis con empresas de Barcelona?",
+    "a": "No. Tenemos base en Barcelona, pero trabajamos en remoto con empresas y agencias de toda España y Latinoamérica."
+  },
+  {
+    "q": "¿Trabajáis con agencias?",
+    "a": "Sí. Gestionamos LinkedIn Ads como partner de agencias, bajo su marca y de forma confidencial."
+  },
+  {
+    "q": "¿Hay permanencia?",
+    "a": "No. Trabajamos sin permanencia: si seguimos juntos es porque las campañas funcionan."
+  }
+];
+
+const pageUrl = 'https://fluxxoai.com/agencia-linkedin-ads/';
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": `${pageUrl}#service`,
+    "name": "Gestión de campañas de LinkedIn Ads",
+    "serviceType": "Publicidad en LinkedIn (B2B)",
+    "url": pageUrl,
+    "description": "Estrategia, configuración y optimización de campañas de LinkedIn Ads: Sponsored Content, Lead Gen Forms, Message Ads y segmentación por cargo, sector y empresa.",
+    "provider": {
+      "@id": "https://fluxxoai.com/#organization",
+      "@type": "Organization",
+      "name": "Fluxxo"
+    },
+    "areaServed": [
+      {
+        "@type": "City",
+        "name": "Barcelona"
+      },
+      {
+        "@type": "Country",
+        "name": "España"
+      },
+      {
+        "@type": "Place",
+        "name": "Latinoamérica"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } }))
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Inicio",
+        "item": "https://fluxxoai.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Agencia de LinkedIn Ads",
+        "item": pageUrl
+      }
+    ]
+  }
+];
+---
+
+<Layout
+  title="Agencia de LinkedIn Ads en Barcelona | Fluxxo"
+  description="Agencia de LinkedIn Ads en Barcelona. Gestionamos campañas B2B de Sponsored Content, Lead Gen Forms y Message Ads para empresas y agencias de toda España."
+  schema={schema}
+>
+  <Nav />
+
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+      <div class="hero-glow-1"></div>
+      <div class="hero-glow-2"></div>
+    </div>
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="section-tag" style="margin-bottom:1.25rem">LinkedIn Ads · B2B</div>
+        <h1 class="hero-h1">Agencia de<br /><span class="accent">LinkedIn Ads</span><br />en Barcelona</h1>
+        <p class="hero-sub">Campañas de LinkedIn Ads para llegar a decisores por cargo, sector y tamaño de empresa. Estrategia, configuración y optimización para <strong>empresas y agencias de toda España</strong> que venden a otras empresas.</p>
+        <div class="hero-btns">
+          <a href="/#contacto" class="btn-primary">Solicitar propuesta</a>
+          <a href="#servicio" class="btn-secondary">Qué incluye</a>
+        </div>
+      </div>
+      <div class="hero-metrics">
+        <div class="metric-card featured">
+          <div class="metric-value">+<em>8</em> años</div>
+          <div class="metric-label">De experiencia en paid media</div>
+          <div class="metric-bar"><div class="metric-fill" style="width:80%"></div></div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">+<em>15</em>M€</div>
+          <div class="metric-label">Invertidos en campañas</div>
+          <div class="metric-bar"><div class="metric-fill" style="width:70%"></div></div>
+        </div>
+        <div class="metrics-small">
+          <div class="metric-small">
+            <div class="metric-small-value">+<em>27</em></div>
+            <div class="metric-small-label">Marcas gestionadas</div>
+          </div>
+          <div class="metric-small">
+            <div class="metric-small-value"><em>48</em>h</div>
+            <div class="metric-small-label">Para tu propuesta</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="intro">
+    <div class="section-inner">
+      <div class="section-tag reveal">Por qué una agencia especialista</div>
+      <h2 class="section-title reveal">Por qué contratar una agencia<br /><span class="dim">de LinkedIn Ads en Barcelona.</span></h2>
+      <div class="article-body cg-prose reveal">
+        <p><strong>Una agencia de LinkedIn Ads diseña, lanza y optimiza campañas en LinkedIn para llegar a profesionales concretos: por cargo, sector, tamaño de empresa o empresa objetivo.</strong> El objetivo no es el alcance, sino conseguir reuniones, demos y leads cualificados.</p>
+        <p>LinkedIn permite segmentar con datos profesionales que otras plataformas no tienen. Por eso es el canal habitual del B2B. También suele tener un coste por clic más alto que otras redes, así que compensa cuando tu cliente ideal es muy concreto y el valor de cada cliente es alto.</p>
+        <p>Somos una agencia de paid media con base en Barcelona y trabajamos en remoto con empresas y agencias de toda España. Planificamos LinkedIn junto a <a href="/agencia-google-ads/">Google Ads</a>, <a href="/agencia-meta-ads/">Meta Ads</a> y <a href="/chatgpt-ads/">ChatGPT Ads</a> para que cada euro vaya al canal donde más rinde.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="servicio">
+    <div class="section-inner">
+      <div class="section-tag reveal">Qué incluye</div>
+      <h2 class="section-title reveal">Servicios de LinkedIn Ads<br /><span class="dim">que gestionamos.</span></h2>
+      <div class="services-grid cg-3 reveal">
+        <div class="service-cell">
+          <div class="service-name">Sponsored Content</div>
+          <div class="service-desc">Anuncios de imagen, vídeo, carrusel o documento en el feed de LinkedIn.</div>
+        </div>
+        <div class="service-cell">
+          <div class="service-name">Lead Gen Forms</div>
+          <div class="service-desc">Formularios nativos con los datos del perfil ya rellenados, para captar leads sin salir de LinkedIn.</div>
+        </div>
+        <div class="service-cell">
+          <div class="service-name">Message Ads</div>
+          <div class="service-desc">Mensajes patrocinados directos a la bandeja de entrada de LinkedIn de tu público objetivo.</div>
+        </div>
+        <div class="service-cell">
+          <div class="service-name">Segmentación y ABM</div>
+          <div class="service-desc">Audiencias por cargo, función, sector y tamaño de empresa, y listas de empresas objetivo (account-based marketing).</div>
+        </div>
+        <div class="service-cell">
+          <div class="service-name">Remarketing y audiencias propias</div>
+          <div class="service-desc">Impacto a quien visitó tu web, a tus listas de contactos y a quien interactuó con tus anuncios.</div>
+        </div>
+        <div class="service-cell">
+          <div class="service-name">Medición y conversiones</div>
+          <div class="service-desc">Insight Tag y conversiones configuradas, con conexión a tu CRM cuando es posible, para medir leads cualificados y no solo clics.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="cuando">
+    <div class="section-inner">
+      <div class="section-tag reveal">Cuándo tiene sentido</div>
+      <h2 class="section-title reveal">Cuándo tiene sentido invertir<br /><span class="dim">en LinkedIn Ads.</span></h2>
+      <div class="article-body cg-prose reveal">
+        <p>LinkedIn Ads suele merecer la pena cuando se cumplen varias de estas condiciones:</p>
+        <ul>
+          <li><strong>Vendes a empresas</strong> y tu cliente ideal se puede definir por cargo, función, sector o tamaño de empresa.</li>
+          <li><strong>El valor de cada cliente es alto</strong> y justifica un coste por lead mayor que en otros canales.</li>
+          <li><strong>El ciclo de venta es largo</strong> y necesitas estar presente ante varios decisores de la misma cuenta.</li>
+          <li><strong>Tienes una lista de cuentas objetivo</strong> y quieres llegar a las personas clave dentro de cada una.</li>
+        </ul>
+        <p>Si vendes a consumidor final o con un ticket bajo, normalmente rinden mejor <a href="/agencia-meta-ads/">Meta Ads</a> o <a href="/agencia-google-ads/">Google Ads</a>. En la auditoría te decimos con franqueza si LinkedIn encaja o no en tu caso.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="comparativa">
+    <div class="section-inner">
+      <div class="section-tag reveal">Comparativa</div>
+      <h2 class="section-title reveal">LinkedIn Ads frente a<br /><span class="dim">Google Ads y Meta Ads.</span></h2>
+      <div class="cg-table-wrap reveal">
+        <table class="cg-table">
+          <thead>
+            <tr><th></th><th>LinkedIn Ads</th><th>Google Ads (Search)</th><th>Meta Ads</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Momento del usuario</td><td>Navega por su feed profesional</td><td>Busca algo concreto</td><td>Navega por su feed</td></tr>
+            <tr><td>Segmentación</td><td>Por cargo, sector y empresa</td><td>Por palabras clave</td><td>Por audiencias e intereses</td></tr>
+            <tr><td>Mejor para</td><td>B2B con decisores identificables</td><td>Captar demanda que ya existe</td><td>Generar demanda y B2C</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="section-sub reveal" style="margin-top:1.5rem">No es uno u otro. Lo planificamos junto al resto de canales para que cada euro vaya donde rinde más.</p>
+    </div>
+  </section>
+
+  <section class="section" id="formatos">
+    <div class="section-inner">
+      <div class="section-tag reveal">Formatos</div>
+      <h2 class="section-title reveal">Formatos de anuncio<br /><span class="dim">en LinkedIn Ads.</span></h2>
+      <div class="article-body cg-prose reveal">
+        <h3>Sponsored Content</h3>
+        <p>Anuncios que aparecen en el feed de LinkedIn como una publicación más: imagen única, vídeo, carrusel o documento. Es el formato base para generar notoriedad y tráfico.</p>
+        <h3>Lead Gen Forms</h3>
+        <p>Anuncios con un formulario integrado que se abre dentro de LinkedIn con los datos del perfil del usuario ya cargados. Reducen la fricción para dejar los datos; conviene añadir preguntas de filtro para mantener la calidad.</p>
+        <h3>Message Ads</h3>
+        <p>Mensajes patrocinados que llegan a la bandeja de entrada de LinkedIn. Funcionan bien para invitar a un evento, un webinar o una demo con un mensaje corto y directo.</p>
+        <h3>Thought Leader Ads</h3>
+        <p>Permiten promocionar publicaciones de personas concretas, como un directivo o un experto de tu equipo, en lugar de la página de empresa. Suelen generar más confianza en B2B.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="errores">
+    <div class="section-inner">
+      <div class="section-tag reveal">Diagnóstico</div>
+      <h2 class="section-title reveal">Por qué fallan muchas campañas<br /><span class="dim">de LinkedIn Ads.</span></h2>
+      <div class="article-body cg-prose reveal">
+        <p>Cuando revisamos cuentas de LinkedIn Ads, estos son los problemas más habituales:</p>
+        <ol>
+          <li><strong>Audiencias mal dimensionadas.</strong> Si son demasiado pequeñas, apenas entregan impresiones; si son demasiado amplias, diluyen el presupuesto en gente que no es tu cliente.</li>
+          <li><strong>Pedir demasiado pronto.</strong> Ofrecer una demo a quien aún no te conoce rinde peor que ofrecer antes un contenido útil.</li>
+          <li><strong>Lead Gen Forms sin filtro.</strong> Sin preguntas de cualificación, llegan muchos contactos y pocos clientes potenciales.</li>
+          <li><strong>Medir solo clics o coste por lead.</strong> Lo que importa es cuántos leads se convierten en oportunidades y en clientes.</li>
+          <li><strong>Presupuesto insuficiente para aprender.</strong> Con un coste por clic alto, un presupuesto muy corto no da datos suficientes para optimizar.</li>
+          <li><strong>Leads sin seguimiento comercial.</strong> Un lead que tarda días en recibir respuesta pierde valor.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="proceso">
+    <div class="section-inner">
+      <div class="section-tag reveal">Cómo trabajamos</div>
+      <h2 class="section-title reveal">Así trabaja nuestra<br /><span class="dim">agencia de LinkedIn Ads.</span></h2>
+      <div class="process-grid">
+        <div class="process-step reveal reveal-delay-1">
+          <div class="step-circle">01</div>
+          <div class="step-title">Auditoría y objetivos</div>
+          <div class="step-desc">Definimos el cliente ideal, las cuentas objetivo y qué es un lead cualificado para ti.</div>
+        </div>
+        <div class="process-step reveal reveal-delay-2">
+          <div class="step-circle">02</div>
+          <div class="step-title">Estrategia y audiencias</div>
+          <div class="step-desc">Audiencias, formatos, mensajes, presupuesto y KPIs alineados con tu embudo.</div>
+        </div>
+        <div class="process-step reveal reveal-delay-3">
+          <div class="step-circle">03</div>
+          <div class="step-title">Lanzamiento y optimización</div>
+          <div class="step-desc">Activamos las campañas y las optimizamos cada semana con datos.</div>
+        </div>
+        <div class="process-step reveal reveal-delay-4">
+          <div class="step-circle">04</div>
+          <div class="step-title">Reporting</div>
+          <div class="step-desc">Inversión, leads, calidad de los contactos y coste por resultado, explicado con claridad.</div>
+        </div>
+      </div>
+      <p class="section-sub reveal" style="margin-top:2.5rem"><strong>Precio:</strong> fee de gestión sobre la inversión publicitaria, sin permanencias ni costes ocultos. Te lo detallamos en la propuesta.</p>
+    </div>
+  </section>
+
+  <section class="section" id="experiencia">
+    <div class="section-inner">
+      <div class="section-tag reveal">Experiencia</div>
+      <h2 class="section-title reveal">Especialistas en paid media<br /><span class="dim">con más de 8 años de experiencia.</span></h2>
+      <div class="article-body cg-prose reveal">
+        <p>Fluxxo reúne más de 8 años de experiencia en paid media con marcas como Lidl, Tous, ISDIN, MediaMarkt o Renfe. En LinkedIn Ads aplicamos el mismo método que en el resto de canales: estructura clara, medición fiable y optimización semanal.</p>
+        <p>Trabajamos con empresas que tienen equipo de marketing propio y con agencias que necesitan un partner especialista, de forma confidencial y bajo su marca.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="otros-servicios">
+    <div class="section-inner">
+      <div class="section-tag reveal">Más servicios</div>
+      <h2 class="section-title reveal">Otros servicios<br /><span class="dim">de Fluxxo.</span></h2>
+      <div class="article-body cg-prose reveal">
+        <ul>
+          <li><a href="/agencia-google-ads/">Google Ads</a>: para captar a quien ya busca tu servicio</li>
+          <li><a href="/agencia-meta-ads/">Meta Ads</a>: para generar demanda en Facebook e Instagram</li>
+          <li><a href="/chatgpt-ads/">ChatGPT Ads</a>: para estar en las conversaciones donde se comparan opciones</li>
+          <li><a href="/agencia-seo/">SEO</a>: para posicionar tu web en Google</li>
+          <li><a href="/agencia-geo/">GEO</a>: para que las IA conozcan y citen tu marca</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <FAQ faqs={faqs} title="Preguntas frecuentes" subtitle="sobre LinkedIn Ads." />
+
+  <section class="lead-section" style="padding:5rem 2.5rem">
+    <div class="lead-glow"></div>
+    <div class="lead-inner" style="text-align:center;position:relative;z-index:2">
+      <div class="section-tag" style="display:inline-flex;margin-bottom:1.25rem">¿Hablamos?</div>
+      <h2 class="lead-title" style="margin-bottom:1rem">¿Hablamos de tus<br /><em>campañas B2B?</em></h2>
+      <p class="lead-sub" style="margin-bottom:2rem">Cuéntanos tu objetivo y te proponemos una estrategia de LinkedIn Ads en 48 horas. Sin compromiso.</p>
+      <a href="/#contacto" class="btn-primary" style="display:inline-flex;margin:0 auto">Solicitar propuesta</a>
+    </div>
+  </section>
+
+  <Footer />
+</Layout>
+
+<style>
+  .cg-prose { max-width: 760px; }
+  .cg-prose h3 { font-size: 19px; font-weight: 500; color: var(--white); margin: 2rem 0 1rem; }
+  .cg-prose ol { margin: 0 0 1.5rem; padding-left: 1.4rem; display: flex; flex-direction: column; gap: 10px; }
+  .cg-3 { grid-template-columns: repeat(3, 1fr); }
+  @media (max-width: 900px) { .cg-3 { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 560px) { .cg-3 { grid-template-columns: 1fr; } }
+  .cg-table-wrap { overflow-x: auto; border: 1px solid var(--border, #22252b); border-radius: 14px; }
+  .cg-table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 620px; }
+  .cg-table th, .cg-table td { text-align: left; padding: 14px 18px; border-bottom: 1px solid var(--border, #22252b); vertical-align: top; line-height: 1.5; }
+  .cg-table thead th { font-weight: 600; color: var(--blue); background: rgba(77,158,255,.06); }
+  .cg-table tbody td:first-child { color: var(--gray-3, #6b717b); font-size: 12px; text-transform: uppercase; letter-spacing: .06em; white-space: nowrap; }
+  .cg-table tbody tr:last-child td { border-bottom: none; }
+  .cg-table td { color: var(--gray-1, #ccc); }
+</style>

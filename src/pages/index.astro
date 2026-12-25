@@ -9,19 +9,19 @@ import CookieConsent from '../components/CookieConsent.astro';
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Agencia de Paid Media y Google Ads en Barcelona | Fluxxo</title>
-<meta name="description" content="Agencia de paid media en Barcelona especializada en Google Ads (SEM), Meta Ads y ChatGPT Ads. Campañas para empresas y agencias en toda España.">
+<title>Agencia de Paid Media, SEO y GEO en Barcelona | Fluxxo</title>
+<meta name="description" content="Agencia de paid media, SEO y GEO en Barcelona: Google Ads, Meta Ads, ChatGPT Ads, LinkedIn Ads y TikTok Ads. Para empresas y agencias de toda España.">
 <link rel="canonical" href="https://fluxxoai.com/">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<meta property="og:title" content="Agencia de Paid Media y Google Ads en Barcelona | Fluxxo">
-<meta property="og:description" content="Agencia de paid media en Barcelona especializada en Google Ads (SEM), Meta Ads y ChatGPT Ads. Campañas para empresas y agencias en toda España.">
+<meta property="og:title" content="Agencia de Paid Media, SEO y GEO en Barcelona | Fluxxo">
+<meta property="og:description" content="Agencia de paid media, SEO y GEO en Barcelona: Google Ads, Meta Ads, ChatGPT Ads, LinkedIn Ads y TikTok Ads. Para empresas y agencias de toda España.">
 <meta property="og:url" content="https://fluxxoai.com/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://fluxxoai.com/og-default.jpg">
 <meta property="og:locale" content="es_ES">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Agencia de Paid Media y Google Ads en Barcelona | Fluxxo">
-<meta name="twitter:description" content="Agencia de paid media en Barcelona especializada en Google Ads (SEM), Meta Ads y ChatGPT Ads. Campañas para empresas y agencias en toda España.">
+<meta name="twitter:title" content="Agencia de Paid Media, SEO y GEO en Barcelona | Fluxxo">
+<meta name="twitter:description" content="Agencia de paid media, SEO y GEO en Barcelona: Google Ads, Meta Ads, ChatGPT Ads, LinkedIn Ads y TikTok Ads. Para empresas y agencias de toda España.">
 <meta name="twitter:image" content="https://fluxxoai.com/og-default.jpg">
 <script type="application/ld+json" is:inline>
 {
@@ -35,7 +35,7 @@ import CookieConsent from '../components/CookieConsent.astro';
       "url": "https://fluxxoai.com/",
       "logo": {"@type": "ImageObject", "url": "https://fluxxoai.com/favicon.svg"},
       "image": "https://fluxxoai.com/og-default.jpg",
-      "description": "Agencia de paid media en Barcelona especializada en Google Ads (SEM), Meta Ads, ChatGPT Ads, TikTok Ads y publicidad programática para empresas y agencias de toda España.",
+      "description": "Agencia en Barcelona especializada en paid media (Google Ads, Meta Ads, ChatGPT Ads, LinkedIn Ads y TikTok Ads) y en posicionamiento SEO y GEO para empresas y agencias de toda España.",
       "address": {"@type": "PostalAddress", "addressLocality": "Barcelona", "addressRegion": "Cataluña", "addressCountry": "ES"},
       "areaServed": [{"@type": "Country", "name": "España"}, {"@type": "Place", "name": "Latinoamérica"}],
       "knowsLanguage": ["es", "en"],
@@ -45,16 +45,18 @@ import CookieConsent from '../components/CookieConsent.astro';
         "https://www.instagram.com/fluxxoai",
         "https://www.facebook.com/fluxxoai"
       ],
-      "knowsAbout": ["ChatGPT Ads", "Google Ads", "Meta Ads", "TikTok Ads", "Publicidad programática", "Paid media"],
+      "knowsAbout": ["ChatGPT Ads", "Google Ads", "Meta Ads", "TikTok Ads", "LinkedIn Ads", "SEO", "GEO (Generative Engine Optimization)", "Paid media"],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
-        "name": "Servicios de paid media",
+        "name": "Servicios de paid media y posicionamiento",
         "itemListElement": [
           {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Gestión de ChatGPT Ads", "url": "https://fluxxoai.com/chatgpt-ads/"}},
           {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Gestión de Google Ads (SEM)", "url": "https://fluxxoai.com/agencia-google-ads/"}},
           {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Gestión de Meta Ads", "url": "https://fluxxoai.com/agencia-meta-ads/"}},
-          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Gestión de TikTok Ads"}},
-          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Publicidad programática"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Gestión de TikTok Ads", "url": "https://fluxxoai.com/agencia-tiktok-ads/"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Gestión de LinkedIn Ads", "url": "https://fluxxoai.com/agencia-linkedin-ads/"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Posicionamiento SEO", "url": "https://fluxxoai.com/agencia-seo/"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Posicionamiento GEO (optimización para IA generativa)", "url": "https://fluxxoai.com/agencia-geo/"}},
           {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Partner de paid media para agencias (marca blanca)"}}
         ]
       }
@@ -100,6 +102,19 @@ nav .wrap{display:flex;align-items:center;gap:2rem;height:64px;max-width:none;pa
 .wordmark em{color:var(--blue);font-style:normal}
 .links{display:flex;gap:2rem;font-size:13px;color:var(--mute);margin-left:auto}
 .links a:hover{color:var(--bone)}
+.dd{position:relative;display:flex;align-items:center}
+.dd-trigger{display:inline-flex;align-items:center;gap:6px}
+.dd-trigger svg{transition:transform .2s}
+.dd-menu{position:absolute;top:100%;left:50%;transform:translateX(-50%);padding-top:18px;opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s;z-index:40}
+.dd:hover .dd-menu,.dd:has(:focus-visible) .dd-menu,.dd.open .dd-menu{opacity:1;visibility:visible}
+.dd:hover .dd-trigger svg,.dd.open .dd-trigger svg{transform:rotate(180deg)}
+.dd-panel{display:grid;grid-template-columns:1fr 1fr;gap:6px 28px;min-width:430px;background:rgba(14,15,17,.98);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:0 18px 50px rgba(0,0,0,.55)}
+.dd-group{display:flex;flex-direction:column;gap:2px}
+.dd-title{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin:0 0 8px 10px}
+.dd-panel a{display:block;padding:8px 10px;border-radius:8px;color:var(--soft);font-size:14px;transition:.15s}
+.dd-panel a:hover{background:var(--card2);color:var(--bone)}
+.dd-all{grid-column:1/-1;border-top:1px solid var(--line);margin-top:8px;padding-top:6px}
+.dd-all a{color:var(--blue)}
 .pill{border:1px solid rgba(77,158,255,.6);color:var(--blue);border-radius:999px;padding:6px 14px;font-size:13px;transition:.2s}
 .pill:hover{background:rgba(77,158,255,.12)}
 nav .btn{padding:9px 18px}
@@ -121,11 +136,15 @@ nav .nav-cta:hover{background:#6fb2ff;border-color:#6fb2ff;color:#0A0A0A}
 
 /* CANALES */
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:34px}
-.ch{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 18px;transition:.25s}
+.ch{position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 18px;transition:border-color .25s,transform .25s,background .25s}
 .ch:hover{border-color:rgba(77,158,255,.45)}
+.ch.is-link{cursor:pointer}
+.ch.is-link:hover{transform:translateY(-2px);background:var(--card2)}
+.ch:has(:focus-visible){border-color:var(--blue)}
+.ch-link:focus-visible{outline:none}
+.ch-link::after{content:"";position:absolute;inset:0;border-radius:14px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .ch h3{font-size:16px;font-weight:600;margin-bottom:12px;color:var(--blue)}
-.ch-more{display:inline-block;margin-top:14px;font-size:13px;color:var(--blue)}
-.ch-more:hover{text-decoration:underline}
 .new{font-family:'DM Mono',monospace;font-size:11.5px;color:var(--blue);display:block;margin:-6px 0 12px}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
 .tags span{font-size:12px;color:#c9cdd4;border:1px solid var(--line);background:var(--card2);border-radius:6px;padding:4px 8px}
@@ -150,7 +169,7 @@ nav .nav-cta:hover{background:#6fb2ff;border-color:#6fb2ff;color:#0A0A0A}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:40px;text-align:center;position:relative}
 .steps:before{content:"";position:absolute;top:18px;left:12.5%;right:12.5%;height:1px;background:linear-gradient(90deg,var(--line),rgba(77,158,255,.4),var(--line))}
 .step .num{position:relative;width:38px;height:38px;margin:0 auto 18px;border:1px solid rgba(77,158,255,.7);border-radius:50%;display:grid;place-items:center;font-family:'DM Mono',monospace;font-size:12px;color:var(--blue);background:var(--bg)}
-.step h4{font-size:15px;font-weight:600;margin-bottom:6px}
+.step h3{font-size:15px;font-weight:600;margin-bottom:6px}
 .step p{color:var(--soft);font-weight:300;font-size:14px;line-height:1.5}
 
 /* CONTACTO */
@@ -179,7 +198,7 @@ footer{border-top:1px solid var(--line);padding:50px 0 30px}
 .social{display:flex;gap:10px}
 .social a{width:36px;height:36px;font-size:13px;display:grid;place-items:center;border:1px solid var(--line);background:var(--card);border-radius:10px;color:var(--mute);font-size:15px;transition:.2s}
 .social a:hover{border-color:var(--blue);color:var(--bone)}
-.fcol h5{font-family:'DM Mono',monospace;font-weight:400;font-size:11.5px;letter-spacing:.14em;color:var(--dim);margin-bottom:14px}
+.fcol .fh{font-family:'DM Mono',monospace;font-weight:400;font-size:11.5px;letter-spacing:.14em;color:var(--dim);margin-bottom:14px}
 .fcol a{display:block;color:var(--soft);margin-bottom:9px;font-size:14px}
 .fcol a:hover{color:var(--blue)}
 .fbottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;border-top:1px solid var(--line);margin-top:40px;padding-top:24px;font-family:'DM Mono',monospace;font-size:12.5px;color:var(--dim)}
@@ -201,7 +220,23 @@ footer{border-top:1px solid var(--line);padding:50px 0 30px}
 <nav><div class="wrap">
   <a class="brand" href="#top" aria-label="Fluxxo"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true"><path d="M3 13C3 7.5 6.8 3 13 3" stroke="#4D9EFF" stroke-width="2.2" stroke-linecap="round"/><path d="M3 13C3 18.5 6.8 23 13 23" stroke="#4D9EFF" stroke-width="2.2" stroke-linecap="round"/><path d="M13 3C18.5 3 21.5 7.5 21.5 13C21.5 18.5 18.5 23 13 23" stroke="#4D9EFF" stroke-width="2.2" stroke-linecap="round"/><circle cx="21.5" cy="13" r="2.5" fill="#4D9EFF"/></svg><span class="wordmark">flu<em>xx</em>o</span></a>
   <div class="links">
-    <a href="#servicios">Servicios</a>
+    <div class="dd">
+      <a href="#servicios" class="dd-trigger" aria-haspopup="true">Servicios <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="dd-menu"><div class="dd-panel">
+        <div class="dd-group"><span class="dd-title">Paid media</span>
+          <a href="/agencia-google-ads/">Google Ads</a>
+          <a href="/agencia-meta-ads/">Meta Ads</a>
+          <a href="/chatgpt-ads/">ChatGPT Ads</a>
+          <a href="/agencia-tiktok-ads/">TikTok Ads</a>
+          <a href="/agencia-linkedin-ads/">LinkedIn Ads</a>
+        </div>
+        <div class="dd-group"><span class="dd-title">Posicionamiento</span>
+          <a href="/agencia-seo/">SEO</a>
+          <a href="/agencia-geo/">GEO</a>
+        </div>
+        <div class="dd-all"><a href="#servicios">Ver todos los servicios</a></div>
+      </div></div>
+    </div>
     <a href="/chatgpt-ads/">ChatGPT Ads</a>
     <a href="#experiencia">Experiencia</a>
     <a href="/blog/">Blog</a>
@@ -211,8 +246,8 @@ footer{border-top:1px solid var(--line);padding:50px 0 30px}
 </div></nav>
 
 <header class="hero"><div class="wrap">
-  <h1>Agencia de paid media en Barcelona,<br><span>especialistas en ChatGPT Ads.</span></h1>
-  <p>Estrategia, ejecución y optimización de campañas en Google Ads (SEM), Meta Ads, TikTok, programática y ChatGPT Ads para empresas y agencias de toda España. Resultados medibles y reporting transparente.</p>
+  <h1>Agencia de paid media, SEO y GEO en Barcelona,<br><span>especialistas en ChatGPT Ads.</span></h1>
+  <p>Estrategia, ejecución y optimización de campañas en Google Ads (SEM), Meta Ads, LinkedIn Ads, TikTok Ads y ChatGPT Ads, además de posicionamiento SEO y GEO, para empresas y agencias de toda España. Resultados medibles y reporting transparente.</p>
   <div class="ctas"><a class="btn primary" href="#contacto">Solicitar propuesta</a><a class="btn" href="#experiencia">Ver experiencia</a></div>
   <div class="stats">
     <div class="stat"><b>+8 años</b><span>de experiencia en paid media</span></div>
@@ -226,12 +261,22 @@ footer{border-top:1px solid var(--line);padding:50px 0 30px}
   <h2>Todo el ecosistema de paid media.</h2>
   <p class="sub">Gestionamos cada canal con estrategia propia y optimización continua basada en datos.</p>
   <div class="grid3">
-    <div class="ch"><h3><a href="/agencia-google-ads/">Google Ads</a></h3><div class="tags"><span>Search</span><span>Display</span><span>Shopping</span><span>YouTube</span><span>Performance Max</span><span>Demand Gen</span></div><a class="ch-more" href="/agencia-google-ads/">Ver servicio de Google Ads →</a></div>
-    <div class="ch"><h3><a href="/agencia-meta-ads/">Meta Ads</a></h3><div class="tags"><span>Conversión</span><span>Awareness</span><span>Catálogo</span><span>Remarketing</span><span>Lead Ads</span></div><a class="ch-more" href="/agencia-meta-ads/">Ver servicio de Meta Ads →</a></div>
-    <div class="ch"><h3><a href="/chatgpt-ads/">ChatGPT Ads</a></h3><span class="new">↗ Nuevo en España</span><div class="tags"><span>Banner nativo</span><span>Segmentación por contexto</span><span>Early access</span></div><a class="ch-more" href="/chatgpt-ads/">Ver cómo funciona →</a></div>
-    <div class="ch"><h3>TikTok Ads</h3><div class="tags"><span>In-Feed</span><span>TopView</span><span>Spark Ads</span><span>Branded Hashtag</span></div></div>
-    <div class="ch"><h3>Programática</h3><div class="tags"><span>Display</span><span>Vídeo</span><span>Entornos premium</span><span>DSP</span></div></div>
+    <div class="ch is-link"><h3><a class="ch-link" href="/agencia-google-ads/">Google Ads<span class="sr-only"> — agencia de Google Ads en Barcelona</span></a></h3><div class="tags"><span>Search</span><span>Display</span><span>Shopping</span><span>YouTube</span><span>Performance Max</span><span>Demand Gen</span></div></div>
+    <div class="ch is-link"><h3><a class="ch-link" href="/agencia-meta-ads/">Meta Ads<span class="sr-only"> — agencia de Facebook Ads e Instagram Ads</span></a></h3><div class="tags"><span>Conversión</span><span>Awareness</span><span>Catálogo</span><span>Remarketing</span><span>Lead Ads</span></div></div>
+    <div class="ch is-link"><h3><a class="ch-link" href="/chatgpt-ads/">ChatGPT Ads<span class="sr-only"> — agencia de ChatGPT Ads en España</span></a></h3><span class="new">↗ Nuevo en España</span><div class="tags"><span>Banner nativo</span><span>Segmentación por contexto</span><span>Early access</span></div></div>
+    <div class="ch is-link"><h3><a class="ch-link" href="/agencia-tiktok-ads/">TikTok Ads<span class="sr-only"> — agencia de TikTok Ads</span></a></h3><div class="tags"><span>In-Feed</span><span>TopView</span><span>Spark Ads</span><span>Branded Hashtag</span></div></div>
+    <div class="ch is-link"><h3><a class="ch-link" href="/agencia-linkedin-ads/">LinkedIn Ads<span class="sr-only"> — agencia de LinkedIn Ads para B2B</span></a></h3><div class="tags"><span>Sponsored Content</span><span>Lead Gen Forms</span><span>Message Ads</span><span>Segmentación por cargo</span></div></div>
     <div class="ch"><h3>Audio digital</h3><div class="tags"><span>Spotify Ads</span><span>Podcast ads</span><span>Audio programático</span></div></div>
+  </div>
+</div></section>
+
+<section id="posicionamiento"><div class="wrap">
+  <span class="eyebrow">Posicionamiento</span>
+  <h2>Visibilidad en Google y en la IA.</h2>
+  <p class="sub">Además del paid media, trabajamos tu posicionamiento orgánico: SEO para aparecer en Google y GEO para que las IA generativas conozcan y mencionen tu marca.</p>
+  <div class="grid2">
+    <div class="ch is-link"><h3><a class="ch-link" href="/agencia-seo/">SEO<span class="sr-only"> — agencia SEO en Barcelona</span></a></h3><div class="tags"><span>Auditoría SEO</span><span>SEO técnico</span><span>Contenido</span><span>Link building</span><span>Medición</span></div></div>
+    <div class="ch is-link"><h3><a class="ch-link" href="/agencia-geo/">GEO<span class="sr-only"> — optimización para ChatGPT, Gemini y Perplexity</span></a></h3><div class="tags"><span>ChatGPT</span><span>Gemini</span><span>Perplexity</span><span>Google AI Overviews</span><span>Datos estructurados</span><span>Citas y menciones</span></div></div>
   </div>
 </div></section>
 
@@ -256,10 +301,10 @@ footer{border-top:1px solid var(--line);padding:50px 0 30px}
   <span class="eyebrow">Proceso</span>
   <h2>Cómo trabajamos.</h2>
   <div class="steps">
-    <div class="step"><div class="num">01</div><h4>Briefing</h4><p>Objetivos, audiencia y contexto competitivo</p></div>
-    <div class="step"><div class="num">02</div><h4>Estrategia</h4><p>Canales, formatos, presupuesto y KPIs</p></div>
-    <div class="step"><div class="num">03</div><h4>Ejecución</h4><p>Activación y gestión de campañas</p></div>
-    <div class="step"><div class="num">04</div><h4>Optimización</h4><p>Análisis continuo y reporting detallado</p></div>
+    <div class="step"><div class="num">01</div><h3>Briefing</h3><p>Objetivos, audiencia y contexto competitivo</p></div>
+    <div class="step"><div class="num">02</div><h3>Estrategia</h3><p>Canales, formatos, presupuesto y KPIs</p></div>
+    <div class="step"><div class="num">03</div><h3>Ejecución</h3><p>Activación y gestión de campañas</p></div>
+    <div class="step"><div class="num">04</div><h3>Optimización</h3><p>Análisis continuo y reporting detallado</p></div>
   </div>
 </div></section>
 
@@ -295,17 +340,17 @@ footer{border-top:1px solid var(--line);padding:50px 0 30px}
   <div class="fgrid">
     <div>
       <a class="brand" href="#top" aria-label="Fluxxo"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true"><path d="M3 13C3 7.5 6.8 3 13 3" stroke="#4D9EFF" stroke-width="2.2" stroke-linecap="round"/><path d="M3 13C3 18.5 6.8 23 13 23" stroke="#4D9EFF" stroke-width="2.2" stroke-linecap="round"/><path d="M13 3C18.5 3 21.5 7.5 21.5 13C21.5 18.5 18.5 23 13 23" stroke="#4D9EFF" stroke-width="2.2" stroke-linecap="round"/><circle cx="21.5" cy="13" r="2.5" fill="#4D9EFF"/></svg><span class="wordmark">flu<em>xx</em>o</span></a>
-      <p>Agencia de paid media y ChatGPT Ads para empresas y agencias en España.</p>
+      <p>Agencia de paid media, SEO y GEO para empresas y agencias en España.</p>
       <div class="social">
         <a href="https://www.linkedin.com/company/fluxxoai" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
         <a href="https://www.instagram.com/fluxxoai" target="_blank" rel="noopener" aria-label="Instagram">ig</a>
         <a href="https://www.facebook.com/fluxxoai" target="_blank" rel="noopener" aria-label="Facebook">fb</a>
       </div>
     </div>
-    <div class="fcol"><h5>SERVICIOS</h5>
-      <a href="/agencia-google-ads/">Google Ads</a><a href="/agencia-meta-ads/">Meta Ads</a><a href="/chatgpt-ads/">ChatGPT Ads</a><a href="#servicios">TikTok Ads</a><a href="#servicios">Programática</a>
+    <div class="fcol"><div class="fh">SERVICIOS</div>
+      <a href="/agencia-google-ads/">Google Ads</a><a href="/agencia-meta-ads/">Meta Ads</a><a href="/chatgpt-ads/">ChatGPT Ads</a><a href="/agencia-tiktok-ads/">TikTok Ads</a><a href="/agencia-linkedin-ads/">LinkedIn Ads</a><a href="/agencia-seo/">SEO</a><a href="/agencia-geo/">GEO</a>
     </div>
-    <div class="fcol"><h5>EMPRESA</h5>
+    <div class="fcol"><div class="fh">EMPRESA</div>
       <a href="#top">Inicio</a><a href="/nosotros/">Nosotros</a><a href="/blog/">Blog</a><a href="#contacto">Contacto</a>
       <a href="/legal/aviso-legal/" target="_blank" rel="noopener">Aviso legal</a>
       <a href="/legal/privacidad/" target="_blank" rel="noopener">Política de privacidad</a>
@@ -313,7 +358,7 @@ footer{border-top:1px solid var(--line);padding:50px 0 30px}
       <a href="#" data-cookie-settings>Configurar cookies</a>
     </div>
   </div>
-  <div class="fbottom"><span>© 2026 Fluxxo AI · fluxxoai.com · España</span><span>Publicidad digital para empresas y agencias</span></div>
+  <div class="fbottom"><span>© 2026 Fluxxo AI · fluxxoai.com · España</span><span>Paid media, SEO y GEO para empresas y agencias</span></div>
 </div></footer>
 
 <a class="float" id="float" href="#contacto">Solicitar propuesta</a>
@@ -331,6 +376,16 @@ footer{border-top:1px solid var(--line);padding:50px 0 30px}
 })();
 const f=document.getElementById('float');
 new IntersectionObserver(e=>f.classList.toggle('hide',e[0].isIntersecting),{threshold:.25}).observe(document.querySelector('#contacto'));
+(function(){
+  var dd=document.querySelector('.dd');
+  if(!dd)return;
+  var t=dd.querySelector('.dd-trigger');
+  t.addEventListener('click',function(e){
+    if(window.matchMedia('(hover:none)').matches&&!dd.classList.contains('open')){e.preventDefault();dd.classList.add('open');}
+  });
+  document.addEventListener('click',function(e){if(!dd.contains(e.target))dd.classList.remove('open');});
+  dd.addEventListener('keydown',function(e){if(e.key==='Escape'){dd.classList.remove('open');t.blur();}});
+})();
 </script>
 <CookieConsent />
 </body>

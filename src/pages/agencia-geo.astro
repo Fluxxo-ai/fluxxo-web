@@ -1,0 +1,322 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+import FAQ from '../components/FAQ.astro';
+
+const faqs = [
+  {
+    "q": "¿Qué es el GEO?",
+    "a": "GEO (Generative Engine Optimization) es el conjunto de acciones para que tu marca aparezca, se mencione y se cite en las respuestas de asistentes y buscadores de IA generativa, como ChatGPT, Gemini, Perplexity o los resúmenes de IA de Google."
+  },
+  {
+    "q": "¿Qué diferencia hay entre GEO y SEO?",
+    "a": "El SEO busca posiciones en una lista de resultados; el GEO busca ser mencionado y citado dentro de una respuesta redactada por una IA. Comparten la base (contenido útil, web sana técnicamente y autoridad), pero se miden y se trabajan de forma distinta."
+  },
+  {
+    "q": "¿GEO, AEO y LLMO son lo mismo?",
+    "a": "Son nombres distintos para disciplinas muy parecidas: optimizar para que los motores de respuestas y los modelos de lenguaje conozcan y mencionen tu marca. En esta web usamos GEO."
+  },
+  {
+    "q": "¿Se puede garantizar que ChatGPT recomiende mi marca?",
+    "a": "No. Las respuestas de una IA no son deterministas: varían según el modelo, la pregunta y el momento. Lo que se puede hacer es aumentar las probabilidades de que te conozcan y te citen, y medirlo con rigor."
+  },
+  {
+    "q": "¿Cuánto tarda el GEO en dar resultados?",
+    "a": "Todavía no hay plazos fiables. Cada IA actualiza sus fuentes y sus modelos con un ritmo distinto. Por eso medimos una base al empezar y hacemos seguimiento para ver la evolución."
+  },
+  {
+    "q": "¿Cómo se mide el GEO?",
+    "a": "Probando un conjunto fijo de preguntas de tu sector en cada IA y registrando si te mencionan, cómo lo hacen y a quién citan en su lugar. Además se mide el tráfico que llega a tu web desde asistentes de IA, por ejemplo en Google Analytics 4."
+  },
+  {
+    "q": "¿Hace falta SEO para hacer GEO?",
+    "a": "Ayuda mucho. Las IA que consultan la web se apoyan en buscadores y en las páginas que rastrean, así que una web técnicamente sana, con contenido útil y autoridad es la base de las dos disciplinas."
+  },
+  {
+    "q": "¿Cuánto cuesta una agencia GEO?",
+    "a": "Depende del sector, del punto de partida y del alcance. En la propuesta te detallamos el presupuesto para tu caso."
+  },
+  {
+    "q": "¿Trabajáis también ChatGPT Ads?",
+    "a": "Sí. El GEO trabaja la visibilidad orgánica en las respuestas de la IA y ChatGPT Ads es publicidad de pago dentro de ChatGPT. Son canales complementarios y los planificamos juntos."
+  },
+  {
+    "q": "¿Solo trabajáis con empresas de Barcelona?",
+    "a": "No. Tenemos base en Barcelona, pero trabajamos en remoto con empresas y agencias de toda España y Latinoamérica."
+  }
+];
+
+const pageUrl = 'https://fluxxoai.com/agencia-geo/';
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": `${pageUrl}#service`,
+    "name": "Posicionamiento GEO (Generative Engine Optimization)",
+    "serviceType": "Optimización para motores de IA generativa (GEO)",
+    "url": pageUrl,
+    "description": "Auditoría de visibilidad en IA, contenido para respuestas de IA, datos estructurados, menciones y medición para que ChatGPT, Gemini, Perplexity y Google AI Overviews conozcan y citen tu marca.",
+    "provider": {
+      "@id": "https://fluxxoai.com/#organization",
+      "@type": "Organization",
+      "name": "Fluxxo"
+    },
+    "areaServed": [
+      {
+        "@type": "City",
+        "name": "Barcelona"
+      },
+      {
+        "@type": "Country",
+        "name": "España"
+      },
+      {
+        "@type": "Place",
+        "name": "Latinoamérica"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } }))
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Inicio",
+        "item": "https://fluxxoai.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Agencia GEO",
+        "item": pageUrl
+      }
+    ]
+  }
+];
+---
+
+<Layout
+  title="Agencia GEO en Barcelona: posicionamiento en IA | Fluxxo"
+  description="Agencia GEO en Barcelona. Optimizamos tu marca para que ChatGPT, Gemini, Perplexity y Google AI Overviews la conozcan y la citen. Para empresas de toda España."
+  schema={schema}
+>
+  <Nav />
+
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+      <div class="hero-glow-1"></div>
+      <div class="hero-glow-2"></div>
+    </div>
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="section-tag" style="margin-bottom:1.25rem">GEO · Visibilidad en IA</div>
+        <h1 class="hero-h1">Agencia<br /><span class="accent">GEO</span><br />en Barcelona</h1>
+        <p class="hero-sub">Trabajamos para que ChatGPT, Gemini, Perplexity y Google AI Overviews conozcan tu marca y la recomienden cuando tus clientes preguntan. Para <strong>empresas y agencias de toda España</strong>.</p>
+        <div class="hero-btns">
+          <a href="/#contacto" class="btn-primary">Solicitar propuesta</a>
+          <a href="#servicio" class="btn-secondary">Qué incluye</a>
+        </div>
+      </div>
+      <div class="hero-metrics">
+        <div class="metric-card featured">
+          <div class="metric-value"><em>Citas</em></div>
+          <div class="metric-label">Que las IA te mencionen y enlacen</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value"><em>Entidad</em></div>
+          <div class="metric-label">Una marca clara y consistente en la web</div>
+        </div>
+        <div class="metrics-small">
+          <div class="metric-small">
+            <div class="metric-small-value"><em>Contenido</em></div>
+            <div class="metric-small-label">Respuestas directas</div>
+          </div>
+          <div class="metric-small">
+            <div class="metric-small-value"><em>Medición</em></div>
+            <div class="metric-small-label">Prompts y tráfico de IA</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="intro">
+    <div class="section-inner">
+      <div class="section-tag reveal">Qué es el GEO</div>
+      <h2 class="section-title reveal">Qué es el GEO y por qué<br /><span class="dim">importa a tu marca.</span></h2>
+      <div class="article-body cg-prose reveal">
+        <p><strong>GEO (Generative Engine Optimization) es el conjunto de acciones para que tu marca aparezca, se mencione y se cite en las respuestas de los buscadores y asistentes de IA generativa:</strong> ChatGPT, Gemini, Perplexity, Claude o los resúmenes de IA de Google (AI Overviews).</p>
+        <p>Cada vez más personas preguntan a un asistente de IA en lugar de buscar en Google, y esas respuestas recomiendan solo unas pocas marcas y fuentes. Si tu marca no aparece, no entra en la comparación.</p>
+        <p>A diferencia del SEO tradicional, no hay una lista de diez enlaces: la IA construye una respuesta a partir de varias fuentes. Por eso el GEO trabaja tres cosas: que tu web sea fácil de entender (contenido), fácil de verificar (datos estructurados y fuentes) y una referencia en tu sector (menciones y autoridad). Es un campo nuevo y ningún proveedor puede garantizar que una IA te recomiende.</p>
+        <p>En Fluxxo también gestionamos <a href="/chatgpt-ads/">ChatGPT Ads</a>, así que conocemos ChatGPT desde la publicidad de pago y desde la visibilidad orgánica. Si quieres profundizar, tenemos una <a href="/blog/chatgpt-ads/">guía de ChatGPT Ads</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="servicio">
+    <div class="section-inner">
+      <div class="section-tag reveal">Qué incluye</div>
+      <h2 class="section-title reveal">Servicios de GEO<br /><span class="dim">que gestionamos.</span></h2>
+      <div class="services-grid cg-3 reveal">
+        <div class="service-cell">
+          <div class="service-name">Auditoría de visibilidad en IA</div>
+          <div class="service-desc">Probamos un conjunto de preguntas de tu sector en cada IA para ver si te mencionan, cómo lo hacen y a quién citan en su lugar.</div>
+        </div>
+        <div class="service-cell">
+          <div class="service-name">Contenido para respuestas de IA</div>
+          <div class="service-desc">Páginas con definiciones claras, respuestas directas, listas y comparativas que una IA puede extraer y citar.</div>
+        </div>
+        <div class="service-cell">
+          <div class="service-name">Datos estructurados y entidad</div>
+          <div class="service-desc">Schema (Organization, Service, FAQ) y perfiles de marca consistentes que ayudan a las IA a identificar quién eres.</div>
+        </div>
+        <div class="service-cell">
+          <div class="service-name">Menciones y fuentes</div>
+          <div class="service-desc">Presencia en las fuentes que las IA suelen consultar: prensa sectorial, directorios, reseñas y comunidades.</div>
+        </div>
+        <div class="service-cell">
+          <div class="service-name">Acceso técnico</div>
+          <div class="service-desc">Revisión de robots.txt, rastreo y rendimiento para que los bots de las IA puedan leer tu web.</div>
+        </div>
+        <div class="service-cell">
+          <div class="service-name">Medición</div>
+          <div class="service-desc">Seguimiento de menciones y citas por pregunta, y del tráfico que llega desde asistentes de IA en GA4.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="comparativa">
+    <div class="section-inner">
+      <div class="section-tag reveal">Comparativa</div>
+      <h2 class="section-title reveal">GEO frente<br /><span class="dim">al SEO tradicional.</span></h2>
+      <div class="cg-table-wrap reveal">
+        <table class="cg-table">
+          <thead>
+            <tr><th></th><th>SEO</th><th>GEO</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Objetivo</td><td>Aparecer bien posicionado en los resultados de Google y otros buscadores</td><td>Ser mencionado y citado en las respuestas de las IA</td></tr>
+            <tr><td>Resultado que ve el usuario</td><td>Lista de enlaces</td><td>Respuesta redactada con algunas fuentes</td></tr>
+            <tr><td>Cómo se mide</td><td>Posiciones, impresiones y clics</td><td>Menciones, citas y tráfico desde IA</td></tr>
+            <tr><td>Base común</td><td>Contenido útil, web técnicamente sana y autoridad</td><td>Contenido útil, web técnicamente sana y autoridad</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="section-sub reveal" style="margin-top:1.5rem">No son excluyentes. Un buen SEO es la base del GEO, por eso los planteamos <a href="/agencia-seo/">juntos</a>.</p>
+    </div>
+  </section>
+
+  <section class="section" id="promesas">
+    <div class="section-inner">
+      <div class="section-tag reveal">Expectativas</div>
+      <h2 class="section-title reveal">Qué puede (y qué no) prometer<br /><span class="dim">una agencia de GEO.</span></h2>
+      <div class="article-body cg-prose reveal">
+        <p>El GEO es un campo joven y conviene desconfiar de las promesas rotundas. Esto es lo que puedes esperar de un trabajo serio:</p>
+        <ol>
+          <li><strong>Sin garantías de aparecer.</strong> Las respuestas de una IA varían según el modelo, la pregunta y el momento, y nadie controla lo que una IA decide citar.</li>
+          <li><strong>Medición con muestras repetidas.</strong> Una sola prueba no vale: se repite el mismo conjunto de preguntas a lo largo del tiempo para ver tendencias.</li>
+          <li><strong>Trabajo sobre lo que sí depende de ti.</strong> Contenido claro, web accesible, datos estructurados, marca coherente y presencia en fuentes fiables.</li>
+          <li><strong>Apoyo en el SEO.</strong> Las IA que consultan la web se apoyan en buscadores, así que el posicionamiento tradicional sigue sumando.</li>
+          <li><strong>Transparencia.</strong> Te enseñamos qué IA te menciona, cómo y a quién cita en su lugar, y qué hemos cambiado.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="proceso">
+    <div class="section-inner">
+      <div class="section-tag reveal">Cómo trabajamos</div>
+      <h2 class="section-title reveal">Así trabaja nuestra<br /><span class="dim">agencia GEO.</span></h2>
+      <div class="process-grid">
+        <div class="process-step reveal reveal-delay-1">
+          <div class="step-circle">01</div>
+          <div class="step-title">Auditoría de visibilidad</div>
+          <div class="step-desc">Medimos cómo te ven hoy las IA con un conjunto fijo de preguntas de tu sector.</div>
+        </div>
+        <div class="process-step reveal reveal-delay-2">
+          <div class="step-circle">02</div>
+          <div class="step-title">Estrategia</div>
+          <div class="step-desc">Definimos contenidos, datos estructurados y fuentes donde conviene estar presente.</div>
+        </div>
+        <div class="process-step reveal reveal-delay-3">
+          <div class="step-circle">03</div>
+          <div class="step-title">Implementación</div>
+          <div class="step-desc">Ejecutamos o guiamos las mejoras en tu web y en tu presencia externa.</div>
+        </div>
+        <div class="process-step reveal reveal-delay-4">
+          <div class="step-circle">04</div>
+          <div class="step-title">Medición y seguimiento</div>
+          <div class="step-desc">Repetimos las pruebas y medimos el tráfico desde IA para ver la evolución.</div>
+        </div>
+      </div>
+      <p class="section-sub reveal" style="margin-top:2.5rem"><strong>Precio:</strong> presupuesto a medida según el alcance y el punto de partida. Te lo detallamos en la propuesta.</p>
+    </div>
+  </section>
+
+  <section class="section" id="chatgpt-ads-geo">
+    <div class="section-inner">
+      <div class="section-tag reveal">GEO y ChatGPT Ads</div>
+      <h2 class="section-title reveal">GEO y ChatGPT Ads:<br /><span class="dim">orgánico y de pago.</span></h2>
+      <div class="article-body cg-prose reveal">
+        <p>El GEO trabaja la visibilidad orgánica dentro de las respuestas de la IA, y se acumula con el tiempo. <a href="/chatgpt-ads/">ChatGPT Ads</a> es publicidad de pago: un banner nativo que aparece debajo de la respuesta cuando la conversación encaja con lo que ofreces.</p>
+        <p>Lo habitual es combinarlos: la publicidad da presencia inmediata y datos para aprender qué conversaciones importan, y el GEO construye la visibilidad que no depende de la inversión.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="otros-servicios">
+    <div class="section-inner">
+      <div class="section-tag reveal">Más servicios</div>
+      <h2 class="section-title reveal">Otros servicios<br /><span class="dim">de Fluxxo.</span></h2>
+      <div class="article-body cg-prose reveal">
+        <ul>
+          <li><a href="/agencia-seo/">SEO</a>: la base del posicionamiento en Google y en IA</li>
+          <li><a href="/chatgpt-ads/">ChatGPT Ads</a>: publicidad de pago dentro de ChatGPT</li>
+          <li><a href="/agencia-google-ads/">Google Ads</a>: para captar a quien ya busca tu servicio</li>
+          <li><a href="/agencia-meta-ads/">Meta Ads</a>: para generar demanda en Facebook e Instagram</li>
+          <li><a href="/agencia-linkedin-ads/">LinkedIn Ads</a>: para llegar a decisores en B2B</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <FAQ faqs={faqs} title="Preguntas frecuentes" subtitle="sobre GEO." />
+
+  <section class="lead-section" style="padding:5rem 2.5rem">
+    <div class="lead-glow"></div>
+    <div class="lead-inner" style="text-align:center;position:relative;z-index:2">
+      <div class="section-tag" style="display:inline-flex;margin-bottom:1.25rem">¿Hablamos?</div>
+      <h2 class="lead-title" style="margin-bottom:1rem">¿Hablamos de tu<br /><em>visibilidad en IA?</em></h2>
+      <p class="lead-sub" style="margin-bottom:2rem">Cuéntanos tu sector y te proponemos una auditoría de visibilidad en IA en 48 horas. Sin compromiso.</p>
+      <a href="/#contacto" class="btn-primary" style="display:inline-flex;margin:0 auto">Solicitar propuesta</a>
+    </div>
+  </section>
+
+  <Footer />
+</Layout>
+
+<style>
+  .cg-prose { max-width: 760px; }
+  .cg-prose h3 { font-size: 19px; font-weight: 500; color: var(--white); margin: 2rem 0 1rem; }
+  .cg-prose ol { margin: 0 0 1.5rem; padding-left: 1.4rem; display: flex; flex-direction: column; gap: 10px; }
+  .cg-3 { grid-template-columns: repeat(3, 1fr); }
+  @media (max-width: 900px) { .cg-3 { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 560px) { .cg-3 { grid-template-columns: 1fr; } }
+  .cg-table-wrap { overflow-x: auto; border: 1px solid var(--border, #22252b); border-radius: 14px; }
+  .cg-table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 620px; }
+  .cg-table th, .cg-table td { text-align: left; padding: 14px 18px; border-bottom: 1px solid var(--border, #22252b); vertical-align: top; line-height: 1.5; }
+  .cg-table thead th { font-weight: 600; color: var(--blue); background: rgba(77,158,255,.06); }
+  .cg-table tbody td:first-child { color: var(--gray-3, #6b717b); font-size: 12px; text-transform: uppercase; letter-spacing: .06em; white-space: nowrap; }
+  .cg-table tbody tr:last-child td { border-bottom: none; }
+  .cg-table td { color: var(--gray-1, #ccc); }
+</style>

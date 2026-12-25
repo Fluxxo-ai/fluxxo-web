@@ -1,6 +1,7 @@
 ---
 // Menu comun de las paginas secundarias (blog, nosotros, legal, 404).
-// La home (src/pages/index.astro) tiene su propio menu con los mismos enlaces.
+// La home (src/pages/index.astro) tiene su propio menu con los mismos enlaces y el mismo desplegable.
+// Si cambias los servicios del desplegable, actualizalo tambien en la home.
 ---
 <nav class="nav" id="nav">
   <a href="/" class="nav-logo">
@@ -13,7 +14,27 @@
     <span class="nav-wordmark">flu<em>xx</em>o</span>
   </a>
   <div class="nav-links">
-    <a href="/#servicios" class="nav-link">Servicios</a>
+    <div class="nav-dd" id="navDd">
+      <a href="/#servicios" class="nav-link nav-dd-trigger" aria-haspopup="true">Servicios <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+      <div class="nav-dd-menu">
+        <div class="nav-dd-panel">
+          <div class="nav-dd-group">
+            <span class="nav-dd-title">Paid media</span>
+            <a href="/agencia-google-ads/">Google Ads</a>
+            <a href="/agencia-meta-ads/">Meta Ads</a>
+            <a href="/chatgpt-ads/">ChatGPT Ads</a>
+            <a href="/agencia-tiktok-ads/">TikTok Ads</a>
+            <a href="/agencia-linkedin-ads/">LinkedIn Ads</a>
+          </div>
+          <div class="nav-dd-group">
+            <span class="nav-dd-title">Posicionamiento</span>
+            <a href="/agencia-seo/">SEO</a>
+            <a href="/agencia-geo/">GEO</a>
+          </div>
+          <div class="nav-dd-all"><a href="/#servicios">Ver todos los servicios</a></div>
+        </div>
+      </div>
+    </div>
     <a href="/chatgpt-ads/" class="nav-link">ChatGPT Ads</a>
     <a href="/#experiencia" class="nav-link">Experiencia</a>
     <a href="/blog/" class="nav-link">Blog</a>
@@ -36,4 +57,58 @@
       nav.style.background = window.scrollY > 20 ? 'rgba(8,8,8,0.98)' : 'rgba(8,8,8,0.92)';
     }
   });
+
+  // Desplegable de Servicios: en escritorio se abre con el cursor (CSS).
+  // En pantallas tactiles, el primer toque lo abre y el segundo va a /#servicios.
+  const dd = document.getElementById('navDd');
+  if (dd) {
+    const trigger = dd.querySelector('.nav-dd-trigger');
+    trigger?.addEventListener('click', (e) => {
+      if (window.matchMedia('(hover: none)').matches && !dd.classList.contains('open')) {
+        e.preventDefault();
+        dd.classList.add('open');
+      }
+    });
+    document.addEventListener('click', (e) => {
+      if (!dd.contains(e.target as Node)) dd.classList.remove('open');
+    });
+    dd.addEventListener('keydown', (e) => {
+      if ((e as KeyboardEvent).key === 'Escape') dd.classList.remove('open');
+    });
+  }
 </script>
+
+<style>
+  .nav-dd { position: relative; display: flex; align-items: center; }
+  .nav-dd-trigger { display: inline-flex; align-items: center; gap: 6px; }
+  .nav-dd-trigger svg { transition: transform 0.2s; }
+  .nav-dd-menu {
+    position: absolute; top: 100%; left: 50%; transform: translateX(-50%);
+    padding-top: 18px; opacity: 0; visibility: hidden;
+    transition: opacity 0.15s, visibility 0.15s; z-index: 110;
+  }
+  .nav-dd:hover .nav-dd-menu,
+  .nav-dd:has(:focus-visible) .nav-dd-menu,
+  .nav-dd.open .nav-dd-menu { opacity: 1; visibility: visible; }
+  .nav-dd:hover .nav-dd-trigger,
+  .nav-dd.open .nav-dd-trigger { color: var(--white); }
+  .nav-dd:hover .nav-dd-trigger svg,
+  .nav-dd.open .nav-dd-trigger svg { transform: rotate(180deg); }
+  .nav-dd-panel {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 6px 28px; min-width: 430px;
+    background: rgba(14, 15, 17, 0.98); border: 1px solid var(--border, #1E1E1E);
+    border-radius: 14px; padding: 18px; box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
+  }
+  .nav-dd-group { display: flex; flex-direction: column; gap: 2px; }
+  .nav-dd-title {
+    font-family: var(--mono, 'DM Mono', monospace); font-size: 11px; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--gray-3, #555); margin: 0 0 8px 10px;
+  }
+  .nav-dd-panel a {
+    display: block; padding: 8px 10px; border-radius: 8px; color: var(--gray-1, #ccc);
+    font-size: 14px; white-space: nowrap; transition: background 0.15s, color 0.15s;
+  }
+  .nav-dd-panel a:hover { background: var(--black-3, #111); color: var(--white, #fff); }
+  .nav-dd-all { grid-column: 1 / -1; border-top: 1px solid var(--border, #1E1E1E); margin-top: 8px; padding-top: 6px; }
+  .nav-dd-all a { color: var(--blue, #4D9EFF); }
+</style>

@@ -1,0 +1,340 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+import FAQ from '../components/FAQ.astro';
+
+const faqs = [
+  {
+    "q": "¿Qué es TikTok Ads?",
+    "a": "Es la plataforma publicitaria de TikTok (TikTok Ads Manager). Permite mostrar anuncios en vídeo vertical a los usuarios de TikTok, con objetivos como ventas, leads, descargas de app o notoriedad."
+  },
+  {
+    "q": "¿Cuánto cuesta una agencia de TikTok Ads?",
+    "a": "Trabajamos con un fee de gestión sobre la inversión publicitaria, sin permanencias. La inversión en TikTok va aparte y la pagas directamente a la plataforma. En la propuesta te lo detallamos para tu caso."
+  },
+  {
+    "q": "¿Cuánto hay que invertir en TikTok Ads?",
+    "a": "No hay una cifra única. TikTok exige presupuestos mínimos por campaña y por grupo de anuncios que pueden variar, y lo recomendable depende de tu objetivo y tu sector. En la propuesta te recomendamos una inversión inicial realista."
+  },
+  {
+    "q": "¿Qué son los Spark Ads?",
+    "a": "Son anuncios que impulsan una publicación orgánica de TikTok, propia o de un creador con su autorización, como si fuera un anuncio. Mantienen los likes y comentarios de la publicación original y suelen parecer más naturales que un anuncio tradicional."
+  },
+  {
+    "q": "¿Hacéis los vídeos?",
+    "a": "Nos centramos en la estrategia, la configuración y la optimización de campañas. Trabajamos con tus vídeos o con tu equipo creativo, y te indicamos qué ángulos, duraciones y formatos probar."
+  },
+  {
+    "q": "¿TikTok Ads o Meta Ads?",
+    "a": "Depende del objetivo y de tu capacidad para producir vídeo. TikTok depende mucho de la creatividad nativa en vídeo vertical; Meta Ads ofrece más formatos y suele ser más fácil de empezar. Lo habitual es probar ambos y comparar el coste por resultado."
+  },
+  {
+    "q": "¿Funciona TikTok Ads para B2B?",
+    "a": "Suele funcionar mejor en B2C, ecommerce y apps. En B2B, LinkedIn Ads permite segmentar por cargo y empresa, aunque TikTok puede tener sentido para notoriedad de marca o nichos concretos. Lo valoramos caso a caso en la auditoría."
+  },
+  {
+    "q": "¿Cuánto tarda TikTok Ads en dar resultados?",
+    "a": "Las primeras señales llegan en días, pero cada campaña pasa por una fase de aprendizaje y suelen hacer falta varias rondas de creatividades. Para evaluar con criterio conviene dejar varias semanas de datos."
+  },
+  {
+    "q": "¿Trabajáis con agencias?",
+    "a": "Sí. Gestionamos TikTok Ads como partner de agencias, bajo su marca y de forma confidencial."
+  },
+  {
+    "q": "¿Hay permanencia?",
+    "a": "No. Trabajamos sin permanencia: si seguimos juntos es porque las campañas funcionan."
+  }
+];
+
+const pageUrl = 'https://fluxxoai.com/agencia-tiktok-ads/';
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": `${pageUrl}#service`,
+    "name": "Gestión de campañas de TikTok Ads",
+    "serviceType": "Publicidad en TikTok",
+    "url": pageUrl,
+    "description": "Estrategia, configuración y optimización de campañas de TikTok Ads: In-Feed, Spark Ads, TopView, Branded Hashtag y campañas de conversión y leads.",
+    "provider": {
+      "@id": "https://fluxxoai.com/#organization",
+      "@type": "Organization",
+      "name": "Fluxxo"
+    },
+    "areaServed": [
+      {
+        "@type": "City",
+        "name": "Barcelona"
+      },
+      {
+        "@type": "Country",
+        "name": "España"
+      },
+      {
+        "@type": "Place",
+        "name": "Latinoamérica"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } }))
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Inicio",
+        "item": "https://fluxxoai.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Agencia de TikTok Ads",
+        "item": pageUrl
+      }
+    ]
+  }
+];
+---
+
+<Layout
+  title="Agencia de TikTok Ads en Barcelona | Fluxxo"
+  description="Agencia de TikTok Ads en Barcelona. Campañas In-Feed, Spark Ads y TopView orientadas a resultados para empresas y agencias de toda España."
+  schema={schema}
+>
+  <Nav />
+
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+      <div class="hero-glow-1"></div>
+      <div class="hero-glow-2"></div>
+    </div>
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="section-tag" style="margin-bottom:1.25rem">TikTok Ads</div>
+        <h1 class="hero-h1">Agencia de<br /><span class="accent">TikTok Ads</span><br />en Barcelona</h1>
+        <p class="hero-sub">Campañas de TikTok Ads (In-Feed, Spark Ads, TopView y más) con medición fiable y optimización continua. Para <strong>empresas y agencias de toda España</strong> que quieren llegar a nuevas audiencias con vídeo vertical.</p>
+        <div class="hero-btns">
+          <a href="/#contacto" class="btn-primary">Solicitar propuesta</a>
+          <a href="#servicio" class="btn-secondary">Qué incluye</a>
+        </div>
+      </div>
+      <div class="hero-metrics">
+        <div class="metric-card featured">
+          <div class="metric-value">+<em>8</em> años</div>
+          <div class="metric-label">De experiencia en paid media</div>
+          <div class="metric-bar"><div class="metric-fill" style="width:80%"></div></div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">+<em>15</em>M€</div>
+          <div class="metric-label">Invertidos en campañas</div>
+          <div class="metric-bar"><div class="metric-fill" style="width:70%"></div></div>
+        </div>
+        <div class="metrics-small">
+          <div class="metric-small">
+            <div class="metric-small-value">+<em>27</em></div>
+            <div class="metric-small-label">Marcas gestionadas</div>
+          </div>
+          <div class="metric-small">
+            <div class="metric-small-value"><em>48</em>h</div>
+            <div class="metric-small-label">Para tu propuesta</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="intro">
+    <div class="section-inner">
+      <div class="section-tag reveal">Por qué una agencia especialista</div>
+      <h2 class="section-title reveal">Por qué contratar una agencia<br /><span class="dim">de TikTok Ads en Barcelona.</span></h2>
+      <div class="article-body cg-prose reveal">
+        <p><strong>Una agencia de TikTok Ads planifica, lanza y optimiza campañas publicitarias en TikTok para conseguir resultados medibles: ventas, leads, descargas de app o notoriedad de marca.</strong></p>
+        <p>TikTok se basa en el vídeo vertical nativo. Un anuncio funciona cuando parece contenido de la plataforma y no un spot de televisión recortado, así que la creatividad pesa más que en otros canales. La estrategia, la medición y la optimización marcan la diferencia entre una campaña que escala y una que quema presupuesto.</p>
+        <p>Nos centramos en la estrategia, la configuración, la medición y la optimización. Trabajamos con tus vídeos o con tu equipo creativo y te decimos qué probar. Y lo coordinamos con <a href="/agencia-meta-ads/">Meta Ads</a>, <a href="/agencia-google-ads/">Google Ads</a> y <a href="/chatgpt-ads/">ChatGPT Ads</a> para que los canales sumen.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="servicio">
+    <div class="section-inner">
+      <div class="section-tag reveal">Qué incluye</div>
+      <h2 class="section-title reveal">Servicios de TikTok Ads<br /><span class="dim">que gestionamos.</span></h2>
+      <div class="services-grid cg-3 reveal">
+        <div class="service-cell">
+          <div class="service-name">In-Feed Ads</div>
+          <div class="service-desc">Anuncios en vídeo que aparecen en el feed de contenido de TikTok, con botón de llamada a la acción.</div>
+        </div>
+        <div class="service-cell">
+          <div class="service-name">Spark Ads</div>
+          <div class="service-desc">Impulsamos publicaciones orgánicas, tuyas o de creadores con su autorización, como anuncio.</div>
+        </div>
+        <div class="service-cell">
+          <div class="service-name">TopView</div>
+          <div class="service-desc">Formato premium: el primer anuncio que ve el usuario al abrir la app, pensado para lanzamientos y notoriedad.</div>
+        </div>
+        <div class="service-cell">
+          <div class="service-name">Branded Hashtag</div>
+          <div class="service-desc">Formato de participación con hashtag de marca para activar a la comunidad.</div>
+        </div>
+        <div class="service-cell">
+          <div class="service-name">Conversión y leads</div>
+          <div class="service-desc">Campañas optimizadas a ventas, registros o formularios de contacto.</div>
+        </div>
+        <div class="service-cell">
+          <div class="service-name">Píxel y Events API</div>
+          <div class="service-desc">Medición fiable para que TikTok optimice con datos reales de conversión.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="cuando">
+    <div class="section-inner">
+      <div class="section-tag reveal">Cuándo tiene sentido</div>
+      <h2 class="section-title reveal">Cuándo tiene sentido invertir<br /><span class="dim">en TikTok Ads.</span></h2>
+      <div class="article-body cg-prose reveal">
+        <p>TikTok Ads suele encajar cuando se cumplen varias de estas condiciones:</p>
+        <ul>
+          <li><strong>Tu producto o servicio se puede enseñar en vídeo</strong>: ecommerce, apps, restauración, belleza, formación u ocio, entre otros.</li>
+          <li><strong>Puedes producir vídeo con regularidad</strong>, propio o con creadores, porque la fatiga creativa llega pronto.</li>
+          <li><strong>Quieres abrir un canal distinto de Google y Meta</strong> para descubrir nuevas audiencias.</li>
+          <li><strong>Buscas notoriedad y demanda</strong>, no solo captar a quien ya te está buscando.</li>
+        </ul>
+        <p>Si vendes a decisores concretos de otras empresas, normalmente conviene más <a href="/agencia-linkedin-ads/">LinkedIn Ads</a>. Si quieres captar a quien ya busca tu servicio, empieza por <a href="/agencia-google-ads/">Google Ads</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="comparativa">
+    <div class="section-inner">
+      <div class="section-tag reveal">Comparativa</div>
+      <h2 class="section-title reveal">TikTok Ads frente a<br /><span class="dim">Meta Ads y Google Ads.</span></h2>
+      <div class="cg-table-wrap reveal">
+        <table class="cg-table">
+          <thead>
+            <tr><th></th><th>TikTok Ads</th><th>Meta Ads</th><th>Google Ads (Search)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Formato principal</td><td>Vídeo vertical nativo</td><td>Imagen, vídeo o carrusel</td><td>Anuncio de texto en resultados</td></tr>
+            <tr><td>Peso de la creatividad</td><td>Muy alto</td><td>Alto</td><td>Bajo</td></tr>
+            <tr><td>Mejor para</td><td>Descubrimiento y generar demanda</td><td>Generar demanda y remarketing</td><td>Captar demanda que ya existe</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="section-sub reveal" style="margin-top:1.5rem">No es uno u otro. Lo planificamos junto al resto de canales para que cada euro vaya donde rinde más.</p>
+    </div>
+  </section>
+
+  <section class="section" id="errores">
+    <div class="section-inner">
+      <div class="section-tag reveal">Diagnóstico</div>
+      <h2 class="section-title reveal">Por qué fallan muchas campañas<br /><span class="dim">de TikTok Ads.</span></h2>
+      <div class="article-body cg-prose reveal">
+        <p>Los fallos más habituales que vemos en cuentas de TikTok Ads son estos:</p>
+        <ol>
+          <li><strong>Reutilizar anuncios de otras plataformas.</strong> Un spot horizontal o muy producido suele rendir peor que un vídeo vertical con aspecto nativo.</li>
+          <li><strong>Sin gancho en los primeros segundos.</strong> Si el inicio no atrapa, el usuario sigue deslizando.</li>
+          <li><strong>Pocas variaciones creativas.</strong> Un mismo vídeo repetido pierde eficacia rápido; hace falta un flujo constante de ángulos nuevos.</li>
+          <li><strong>Medición incompleta.</strong> Sin el píxel y la Events API bien configurados, TikTok optimiza a ciegas.</li>
+          <li><strong>Objetivo equivocado.</strong> Optimizar a vistas o clics cuando lo que necesitas son ventas o leads.</li>
+          <li><strong>Tocar demasiado la campaña.</strong> Los cambios constantes reinician la fase de aprendizaje.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="proceso">
+    <div class="section-inner">
+      <div class="section-tag reveal">Cómo trabajamos</div>
+      <h2 class="section-title reveal">Así trabaja nuestra<br /><span class="dim">agencia de TikTok Ads.</span></h2>
+      <div class="process-grid">
+        <div class="process-step reveal reveal-delay-1">
+          <div class="step-circle">01</div>
+          <div class="step-title">Auditoría</div>
+          <div class="step-desc">Revisamos objetivos, medición, creatividades disponibles y, si ya hay cuenta, sus resultados.</div>
+        </div>
+        <div class="process-step reveal reveal-delay-2">
+          <div class="step-circle">02</div>
+          <div class="step-title">Estrategia</div>
+          <div class="step-desc">Objetivos, audiencias, formatos, plan de pruebas creativas, presupuesto y KPIs.</div>
+        </div>
+        <div class="process-step reveal reveal-delay-3">
+          <div class="step-circle">03</div>
+          <div class="step-title">Lanzamiento y optimización</div>
+          <div class="step-desc">Activamos las campañas y las optimizamos cada semana con datos.</div>
+        </div>
+        <div class="process-step reveal reveal-delay-4">
+          <div class="step-circle">04</div>
+          <div class="step-title">Reporting</div>
+          <div class="step-desc">Inversión, conversiones y coste por resultado, explicado con claridad.</div>
+        </div>
+      </div>
+      <p class="section-sub reveal" style="margin-top:2.5rem"><strong>Precio:</strong> fee de gestión sobre la inversión publicitaria, sin permanencias ni costes ocultos. Te lo detallamos en la propuesta.</p>
+    </div>
+  </section>
+
+  <section class="section" id="experiencia">
+    <div class="section-inner">
+      <div class="section-tag reveal">Experiencia</div>
+      <h2 class="section-title reveal">Especialistas en paid media<br /><span class="dim">con más de 8 años de experiencia.</span></h2>
+      <div class="article-body cg-prose reveal">
+        <p>Fluxxo reúne más de 8 años de experiencia en paid media con marcas como Lidl, Tous, ISDIN, MediaMarkt o Renfe. En TikTok Ads aplicamos el mismo método que en el resto de canales: estructura clara, medición fiable y optimización semanal.</p>
+        <p>Trabajamos con empresas que tienen equipo de marketing propio y con agencias que necesitan un partner especialista, de forma confidencial y bajo su marca.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="otros-servicios">
+    <div class="section-inner">
+      <div class="section-tag reveal">Más servicios</div>
+      <h2 class="section-title reveal">Otros servicios<br /><span class="dim">de Fluxxo.</span></h2>
+      <div class="article-body cg-prose reveal">
+        <ul>
+          <li><a href="/agencia-meta-ads/">Meta Ads</a>: para generar demanda en Facebook e Instagram</li>
+          <li><a href="/agencia-google-ads/">Google Ads</a>: para captar a quien ya busca tu servicio</li>
+          <li><a href="/agencia-linkedin-ads/">LinkedIn Ads</a>: para llegar a decisores en B2B</li>
+          <li><a href="/chatgpt-ads/">ChatGPT Ads</a>: para estar en las conversaciones donde se comparan opciones</li>
+          <li><a href="/agencia-seo/">SEO</a>: para posicionar tu web en Google</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <FAQ faqs={faqs} title="Preguntas frecuentes" subtitle="sobre TikTok Ads." />
+
+  <section class="lead-section" style="padding:5rem 2.5rem">
+    <div class="lead-glow"></div>
+    <div class="lead-inner" style="text-align:center;position:relative;z-index:2">
+      <div class="section-tag" style="display:inline-flex;margin-bottom:1.25rem">¿Hablamos?</div>
+      <h2 class="lead-title" style="margin-bottom:1rem">¿Hablamos de tus<br /><em>campañas?</em></h2>
+      <p class="lead-sub" style="margin-bottom:2rem">Cuéntanos tu objetivo y te proponemos una estrategia de TikTok Ads en 48 horas. Sin compromiso.</p>
+      <a href="/#contacto" class="btn-primary" style="display:inline-flex;margin:0 auto">Solicitar propuesta</a>
+    </div>
+  </section>
+
+  <Footer />
+</Layout>
+
+<style>
+  .cg-prose { max-width: 760px; }
+  .cg-prose h3 { font-size: 19px; font-weight: 500; color: var(--white); margin: 2rem 0 1rem; }
+  .cg-prose ol { margin: 0 0 1.5rem; padding-left: 1.4rem; display: flex; flex-direction: column; gap: 10px; }
+  .cg-3 { grid-template-columns: repeat(3, 1fr); }
+  @media (max-width: 900px) { .cg-3 { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 560px) { .cg-3 { grid-template-columns: 1fr; } }
+  .cg-table-wrap { overflow-x: auto; border: 1px solid var(--border, #22252b); border-radius: 14px; }
+  .cg-table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 620px; }
+  .cg-table th, .cg-table td { text-align: left; padding: 14px 18px; border-bottom: 1px solid var(--border, #22252b); vertical-align: top; line-height: 1.5; }
+  .cg-table thead th { font-weight: 600; color: var(--blue); background: rgba(77,158,255,.06); }
+  .cg-table tbody td:first-child { color: var(--gray-3, #6b717b); font-size: 12px; text-transform: uppercase; letter-spacing: .06em; white-space: nowrap; }
+  .cg-table tbody tr:last-child td { border-bottom: none; }
+  .cg-table td { color: var(--gray-1, #ccc); }
+</style>

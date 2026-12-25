@@ -1,0 +1,317 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+import FAQ from '../components/FAQ.astro';
+
+const faqs = [
+  {
+    "q": "¿Qué hace una agencia SEO?",
+    "a": "Optimiza tu web para que aparezca en las primeras posiciones de Google cuando tus clientes buscan lo que ofreces. Revisa la parte técnica, define qué palabras clave trabajar, mejora o crea contenido, consigue enlaces de calidad y mide los resultados."
+  },
+  {
+    "q": "¿Cuánto cuesta una agencia SEO?",
+    "a": "Depende del tamaño de la web, el sector y la competencia. En la propuesta te detallamos el presupuesto para tu caso."
+  },
+  {
+    "q": "¿Cuánto tarda el SEO en dar resultados?",
+    "a": "Como referencia general del sector, las primeras mejoras suelen verse entre los tres y los seis meses. Depende de la competencia, la antigüedad del dominio y el estado de la web, así que es una estimación y no una promesa."
+  },
+  {
+    "q": "¿Podéis garantizar el primer puesto en Google?",
+    "a": "No. Nadie puede garantizarlo: el algoritmo es de Google y cambia. Lo que sí hacemos es priorizar lo que más impacto tiene, medir con transparencia y explicarte qué funciona y qué no."
+  },
+  {
+    "q": "¿Qué diferencia hay entre SEO y SEM?",
+    "a": "El SEO es el posicionamiento orgánico: el tráfico no se paga por clic, pero tarda en llegar. El SEM es la publicidad de pago en buscadores, como Google Ads, y da visibilidad inmediata. Funcionan mejor combinados."
+  },
+  {
+    "q": "¿Qué diferencia hay entre SEO y GEO?",
+    "a": "El SEO busca aparecer en los resultados de buscadores como Google. El GEO (Generative Engine Optimization) busca que tu marca sea mencionada y citada en las respuestas de ChatGPT, Gemini o Perplexity. Comparten la misma base: contenido útil, una web técnicamente sana y autoridad."
+  },
+  {
+    "q": "¿Trabajáis el SEO local y el SEO para ecommerce?",
+    "a": "Sí. El plan cambia según el caso: una tienda online, un negocio con clientela de una zona o una empresa de servicios no se trabajan igual."
+  },
+  {
+    "q": "¿Qué necesitáis de mi web para empezar?",
+    "a": "Acceso a Google Search Console y a Google Analytics 4 y, si hace falta tocar la web, acceso a tu gestor de contenidos o a quien la mantiene."
+  },
+  {
+    "q": "¿Solo trabajáis con empresas de Barcelona?",
+    "a": "No. Tenemos base en Barcelona, pero trabajamos en remoto con empresas y agencias de toda España y Latinoamérica."
+  }
+];
+
+const pageUrl = 'https://fluxxoai.com/agencia-seo/';
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": `${pageUrl}#service`,
+    "name": "Posicionamiento SEO",
+    "serviceType": "Posicionamiento web en buscadores (SEO)",
+    "url": pageUrl,
+    "description": "Auditoría SEO, SEO técnico, investigación de palabras clave, contenido, link building y medición para posicionar webs en Google.",
+    "provider": {
+      "@id": "https://fluxxoai.com/#organization",
+      "@type": "Organization",
+      "name": "Fluxxo"
+    },
+    "areaServed": [
+      {
+        "@type": "City",
+        "name": "Barcelona"
+      },
+      {
+        "@type": "Country",
+        "name": "España"
+      },
+      {
+        "@type": "Place",
+        "name": "Latinoamérica"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } }))
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Inicio",
+        "item": "https://fluxxoai.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Agencia SEO",
+        "item": pageUrl
+      }
+    ]
+  }
+];
+---
+
+<Layout
+  title="Agencia SEO en Barcelona | Posicionamiento web | Fluxxo"
+  description="Agencia SEO en Barcelona. Auditoría, SEO técnico, contenido y link building para posicionar tu web en Google. Para empresas y agencias de toda España."
+  schema={schema}
+>
+  <Nav />
+
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+      <div class="hero-glow-1"></div>
+      <div class="hero-glow-2"></div>
+    </div>
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="section-tag" style="margin-bottom:1.25rem">SEO · Posicionamiento web</div>
+        <h1 class="hero-h1">Agencia<br /><span class="accent">SEO</span><br />en Barcelona</h1>
+        <p class="hero-sub">Posicionamos tu web en Google con un método claro: auditoría, SEO técnico, contenido y autoridad. Para <strong>empresas y agencias de toda España</strong> que quieren tráfico orgánico que se convierta en clientes.</p>
+        <div class="hero-btns">
+          <a href="/#contacto" class="btn-primary">Solicitar propuesta</a>
+          <a href="#servicio" class="btn-secondary">Qué incluye</a>
+        </div>
+      </div>
+      <div class="hero-metrics">
+        <div class="metric-card featured">
+          <div class="metric-value"><em>Técnico</em></div>
+          <div class="metric-label">Rastreo, indexación, velocidad y estructura</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value"><em>Contenido</em></div>
+          <div class="metric-label">Páginas que responden a lo que busca el usuario</div>
+        </div>
+        <div class="metrics-small">
+          <div class="metric-small">
+            <div class="metric-small-value"><em>Autoridad</em></div>
+            <div class="metric-small-label">Enlaces y menciones</div>
+          </div>
+          <div class="metric-small">
+            <div class="metric-small-value"><em>Medición</em></div>
+            <div class="metric-small-label">Search Console y GA4</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="intro">
+    <div class="section-inner">
+      <div class="section-tag reveal">Qué es el SEO</div>
+      <h2 class="section-title reveal">Qué hace una agencia SEO<br /><span class="dim">en Barcelona.</span></h2>
+      <div class="article-body cg-prose reveal">
+        <p><strong>Una agencia SEO optimiza tu web para que aparezca en las primeras posiciones de Google cuando tus clientes buscan lo que ofreces.</strong> El trabajo combina tres áreas: que Google pueda rastrear y entender tu web (SEO técnico), que tus páginas respondan mejor que las de la competencia a lo que busca el usuario (contenido) y que otras webs de calidad te reconozcan como referencia (autoridad).</p>
+        <p>El tráfico orgánico no se paga por clic, pero tampoco llega de un día para otro. Como referencia general del sector, las primeras mejoras suelen verse entre los tres y los seis meses, según la competencia, la antigüedad del dominio y el estado de la web. Nadie puede garantizar posiciones concretas.</p>
+        <p>Como también gestionamos <a href="/agencia-google-ads/">Google Ads</a>, podemos apoyarnos en los datos de búsqueda de pago para decidir qué palabras clave priorizar en orgánico. Y trabajamos el <a href="/agencia-geo/">GEO</a> para que tu marca también aparezca en las respuestas de las IA.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="servicio">
+    <div class="section-inner">
+      <div class="section-tag reveal">Qué incluye</div>
+      <h2 class="section-title reveal">Servicios de SEO<br /><span class="dim">que gestionamos.</span></h2>
+      <div class="services-grid cg-3 reveal">
+        <div class="service-cell">
+          <div class="service-name">Auditoría SEO</div>
+          <div class="service-desc">Revisión técnica, de contenido y de enlaces para saber dónde estás y qué frena tu posicionamiento.</div>
+        </div>
+        <div class="service-cell">
+          <div class="service-name">SEO técnico</div>
+          <div class="service-desc">Rastreo, indexación, velocidad, estructura de URLs, datos estructurados y Core Web Vitals.</div>
+        </div>
+        <div class="service-cell">
+          <div class="service-name">Palabras clave</div>
+          <div class="service-desc">Qué buscan tus clientes, con qué intención y qué búsquedas merece la pena trabajar.</div>
+        </div>
+        <div class="service-cell">
+          <div class="service-name">Contenido y SEO on-page</div>
+          <div class="service-desc">Páginas de servicio, artículos de blog y optimización de títulos, encabezados y enlazado interno.</div>
+        </div>
+        <div class="service-cell">
+          <div class="service-name">Link building y autoridad</div>
+          <div class="service-desc">Enlaces y menciones de calidad, sin técnicas que Google penaliza.</div>
+        </div>
+        <div class="service-cell">
+          <div class="service-name">Medición y reporting</div>
+          <div class="service-desc">Search Console y GA4 para ver impresiones, clics, posiciones y conversiones orgánicas.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="tipos">
+    <div class="section-inner">
+      <div class="section-tag reveal">Tipos de SEO</div>
+      <h2 class="section-title reveal">Qué tipo de SEO<br /><span class="dim">necesita tu negocio.</span></h2>
+      <div class="article-body cg-prose reveal">
+        <h3>SEO técnico</h3>
+        <p>Garantiza que Google puede rastrear, indexar y entender tu web: arquitectura, velocidad, errores, páginas duplicadas y datos estructurados. Es la base sobre la que se construye todo lo demás.</p>
+        <h3>SEO de contenidos</h3>
+        <p>Crea y mejora las páginas que responden a lo que busca tu cliente, según la intención de búsqueda: informativa, comparativa o de compra.</p>
+        <h3>SEO off-page</h3>
+        <p>Trabaja la autoridad de tu web mediante enlaces y menciones de otras webs relevantes y de calidad.</p>
+        <h3>SEO local</h3>
+        <p>Para negocios con clientela de una zona concreta: ficha de Google Business Profile, reseñas, datos de contacto consistentes y páginas locales.</p>
+        <h3>SEO para ecommerce</h3>
+        <p>Optimización de categorías, fichas de producto y estructura de la tienda para captar búsquedas de compra.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="errores">
+    <div class="section-inner">
+      <div class="section-tag reveal">Diagnóstico</div>
+      <h2 class="section-title reveal">Por qué una web no posiciona<br /><span class="dim">en Google.</span></h2>
+      <div class="article-body cg-prose reveal">
+        <p>Cuando auditamos una web, estos son los motivos más habituales de que no posicione:</p>
+        <ol>
+          <li><strong>Problemas técnicos.</strong> Páginas bloqueadas, sin indexar, lentas o con errores que impiden a Google entenderlas.</li>
+          <li><strong>Contenido que no responde a la intención de búsqueda.</strong> La página habla de tu servicio, pero no de lo que el usuario quiere saber.</li>
+          <li><strong>Canibalización.</strong> Varias páginas de la misma web compiten por la misma palabra clave y se estorban.</li>
+          <li><strong>Poca autoridad.</strong> Pocos enlaces o menciones de calidad en comparación con la competencia.</li>
+          <li><strong>Títulos y encabezados débiles.</strong> Sin la palabra clave principal ni una estructura clara de H1, H2 y H3.</li>
+          <li><strong>Sin medición.</strong> No saber qué páginas traen visitas y cuáles traen clientes impide priorizar.</li>
+          <li><strong>Falta de constancia.</strong> El SEO es acumulativo; abandonar a los dos meses suele significar perder la inversión.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="proceso">
+    <div class="section-inner">
+      <div class="section-tag reveal">Cómo trabajamos</div>
+      <h2 class="section-title reveal">Así trabaja nuestra<br /><span class="dim">agencia SEO.</span></h2>
+      <div class="process-grid">
+        <div class="process-step reveal reveal-delay-1">
+          <div class="step-circle">01</div>
+          <div class="step-title">Auditoría</div>
+          <div class="step-desc">Revisamos la parte técnica, el contenido, los enlaces y la competencia.</div>
+        </div>
+        <div class="process-step reveal reveal-delay-2">
+          <div class="step-circle">02</div>
+          <div class="step-title">Estrategia</div>
+          <div class="step-desc">Plan priorizado: palabras clave, páginas a crear o mejorar y acciones técnicas.</div>
+        </div>
+        <div class="process-step reveal reveal-delay-3">
+          <div class="step-circle">03</div>
+          <div class="step-title">Implementación</div>
+          <div class="step-desc">Ejecutamos o guiamos las mejoras técnicas, de contenido y de autoridad.</div>
+        </div>
+        <div class="process-step reveal reveal-delay-4">
+          <div class="step-circle">04</div>
+          <div class="step-title">Medición y mejora</div>
+          <div class="step-desc">Seguimiento de posiciones, tráfico y conversiones, y ajuste del plan.</div>
+        </div>
+      </div>
+      <p class="section-sub reveal" style="margin-top:2.5rem"><strong>Precio:</strong> presupuesto a medida según el alcance y el punto de partida. Te lo detallamos en la propuesta.</p>
+    </div>
+  </section>
+
+  <section class="section" id="seo-sem">
+    <div class="section-inner">
+      <div class="section-tag reveal">SEO o Google Ads</div>
+      <h2 class="section-title reveal">¿SEO o Google Ads?<br /><span class="dim">La respuesta corta: los dos.</span></h2>
+      <div class="article-body cg-prose reveal">
+        <p>El SEO construye visibilidad que se acumula con el tiempo, mientras que <a href="/agencia-google-ads/">Google Ads</a> da resultados desde el primer día y permite validar qué búsquedas convierten. Lo habitual es usar la publicidad para captar demanda ya y el SEO para reducir la dependencia de la inversión a medio plazo.</p>
+        <p>Y si tu objetivo es aparecer también cuando tus clientes preguntan a ChatGPT o Gemini, el siguiente paso es el <a href="/agencia-geo/">GEO</a>, que se apoya en la misma base de contenido, técnica y autoridad.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="otros-servicios">
+    <div class="section-inner">
+      <div class="section-tag reveal">Más servicios</div>
+      <h2 class="section-title reveal">Otros servicios<br /><span class="dim">de Fluxxo.</span></h2>
+      <div class="article-body cg-prose reveal">
+        <ul>
+          <li><a href="/agencia-geo/">GEO</a>: para que las IA conozcan y citen tu marca</li>
+          <li><a href="/agencia-google-ads/">Google Ads</a>: para captar a quien ya busca tu servicio</li>
+          <li><a href="/agencia-meta-ads/">Meta Ads</a>: para generar demanda en Facebook e Instagram</li>
+          <li><a href="/chatgpt-ads/">ChatGPT Ads</a>: para estar en las conversaciones donde se comparan opciones</li>
+          <li><a href="/agencia-linkedin-ads/">LinkedIn Ads</a>: para llegar a decisores en B2B</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <FAQ faqs={faqs} title="Preguntas frecuentes" subtitle="sobre SEO." />
+
+  <section class="lead-section" style="padding:5rem 2.5rem">
+    <div class="lead-glow"></div>
+    <div class="lead-inner" style="text-align:center;position:relative;z-index:2">
+      <div class="section-tag" style="display:inline-flex;margin-bottom:1.25rem">¿Hablamos?</div>
+      <h2 class="lead-title" style="margin-bottom:1rem">¿Hablamos de tu<br /><em>posicionamiento?</em></h2>
+      <p class="lead-sub" style="margin-bottom:2rem">Cuéntanos tu web y tu objetivo y te proponemos un plan de SEO en 48 horas. Sin compromiso.</p>
+      <a href="/#contacto" class="btn-primary" style="display:inline-flex;margin:0 auto">Solicitar propuesta</a>
+    </div>
+  </section>
+
+  <Footer />
+</Layout>
+
+<style>
+  .cg-prose { max-width: 760px; }
+  .cg-prose h3 { font-size: 19px; font-weight: 500; color: var(--white); margin: 2rem 0 1rem; }
+  .cg-prose ol { margin: 0 0 1.5rem; padding-left: 1.4rem; display: flex; flex-direction: column; gap: 10px; }
+  .cg-3 { grid-template-columns: repeat(3, 1fr); }
+  @media (max-width: 900px) { .cg-3 { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 560px) { .cg-3 { grid-template-columns: 1fr; } }
+  .cg-table-wrap { overflow-x: auto; border: 1px solid var(--border, #22252b); border-radius: 14px; }
+  .cg-table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 620px; }
+  .cg-table th, .cg-table td { text-align: left; padding: 14px 18px; border-bottom: 1px solid var(--border, #22252b); vertical-align: top; line-height: 1.5; }
+  .cg-table thead th { font-weight: 600; color: var(--blue); background: rgba(77,158,255,.06); }
+  .cg-table tbody td:first-child { color: var(--gray-3, #6b717b); font-size: 12px; text-transform: uppercase; letter-spacing: .06em; white-space: nowrap; }
+  .cg-table tbody tr:last-child td { border-bottom: none; }
+  .cg-table td { color: var(--gray-1, #ccc); }
+</style>
