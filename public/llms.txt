@@ -1,6 +1,6 @@
 # Fluxxo
 
-> Fluxxo (fluxxoai.com) es una agencia de paid media con sede en Barcelona (España), especializada en Google Ads (SEM), Meta Ads y ChatGPT Ads. Diseña, ejecuta y optimiza campañas en ChatGPT Ads, Google Ads, Meta Ads, TikTok Ads, publicidad programática y audio digital para empresas con equipo de marketing propio y para agencias que necesitan un partner en marca blanca.
+> Fluxxo (fluxxoai.com) es una agencia de marketing digital con base en Barcelona (España), especializada en paid media y en posicionamiento SEO y GEO. Diseña, configura y optimiza campañas de ChatGPT Ads, Google Ads, Meta Ads, LinkedIn Ads y TikTok Ads, y trabaja el SEO y el GEO (visibilidad en ChatGPT, Gemini, Perplexity y Google AI Overviews) para empresas con equipo de marketing propio y para agencias que necesitan un partner en marca blanca.
 
 - Fundador: Daniel Bagán, más de 8 años de experiencia en paid media.
 - Ámbito: España y Latinoamérica hispanohablante.
@@ -13,10 +13,20 @@
 - [ChatGPT Ads](https://fluxxoai.com/chatgpt-ads/): qué es ChatGPT Ads, cómo funciona, para quién tiene sentido, comparativa con Google Ads y Meta Ads, modelo de trabajo y preguntas frecuentes.
 - [Agencia de Google Ads (SEM)](https://fluxxoai.com/agencia-google-ads/): gestión de Search, Shopping, Performance Max, YouTube y medición de conversiones.
 - [Agencia de Meta Ads](https://fluxxoai.com/agencia-meta-ads/): campañas de Facebook e Instagram Ads para leads y ventas.
+- [Agencia de LinkedIn Ads](https://fluxxoai.com/agencia-linkedin-ads/): campañas B2B por cargo, sector y empresa: Sponsored Content, Lead Gen Forms, Message Ads, Thought Leader Ads y ABM.
+- [Agencia de TikTok Ads](https://fluxxoai.com/agencia-tiktok-ads/): campañas In-Feed, Spark Ads y TopView, con píxel y Events API, para ventas, leads y notoriedad.
+- [Agencia SEO](https://fluxxoai.com/agencia-seo/): auditoría, SEO técnico, palabras clave, contenido, link building y medición para posicionar en Google.
+- [Agencia GEO](https://fluxxoai.com/agencia-geo/): visibilidad de marca en las respuestas de ChatGPT, Gemini, Perplexity y Google AI Overviews, y cómo se mide.
 - [Nosotros](https://fluxxoai.com/nosotros/): quién está detrás de Fluxxo y cómo trabajamos.
 - [Blog](https://fluxxoai.com/blog/): guías y datos sobre ChatGPT Ads y paid media.
 - [Guía de ChatGPT Ads](https://fluxxoai.com/blog/chatgpt-ads/): qué es, cuándo llegó a España, quién ve los anuncios, cómo funcionan y cómo anunciarse en ChatGPT.
 - [Cuánto cuesta anunciarse en ChatGPT](https://fluxxoai.com/blog/cuanto-cuesta-anunciarse-en-chatgpt/): datos reales de una campaña en España (sector inmobiliario): CPC 0,80–1€, CPM 15–20€, CTR 1,8–3%, ≈71€ por conversión.
+- [ChatGPT Ads Manager paso a paso](https://fluxxoai.com/blog/chatgpt-ads-manager/): cómo crear la cuenta y lanzar la primera campaña.
+- [Formatos de anuncios en ChatGPT Ads](https://fluxxoai.com/blog/formatos-anuncios-chatgpt-ads/): imagen única, varias imágenes, anuncios de producto y anuncios visuales.
+- [Pujas en ChatGPT Ads](https://fluxxoai.com/blog/pujas-chatgpt-ads/): puja inteligente, Target CPA y Target CPC, y retirada de Max Bid y Max CPC.
+- [Políticas de ChatGPT Ads](https://fluxxoai.com/blog/politicas-chatgpt-ads/): qué se puede anunciar, sectores prohibidos y restringidos fuera de EE. UU. y cómo evitar rechazos.
+- [Medir conversiones en ChatGPT Ads](https://fluxxoai.com/blog/medir-conversiones-chatgpt-ads/): píxel de OpenAI, API de conversiones y atribución.
+- [Qué es el GEO y cómo aparecer en ChatGPT](https://fluxxoai.com/blog/geo-seo-aparecer-en-chatgpt/): guía de Generative Engine Optimization.
 
 ## Legal
 

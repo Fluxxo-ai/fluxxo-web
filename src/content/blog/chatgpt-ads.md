@@ -46,7 +46,7 @@ No todos los usuarios de ChatGPT ven anuncios. Según lo anunciado por OpenAI:
 - **Sí ven anuncios:** los usuarios del plan gratuito y de ChatGPT Go.
 - **No ven anuncios:** los planes Plus, Pro, Business, Enterprise y Edu.
 - **Menores:** no se muestran anuncios a usuarios que sean o parezcan menores de 18 años.
-- **Temas sensibles:** no aparecen anuncios en conversaciones sobre salud, salud mental o política.
+- **Temas sensibles:** no aparecen anuncios junto a temas sensibles de salud, salud mental, legales o financieros, ni en conversaciones sobre política. Lo detallamos en [políticas de ChatGPT Ads](/blog/politicas-chatgpt-ads/).
 
 Aun así, el plan gratuito es el que usa la mayoría de la gente, así que el público potencial es enorme.
 

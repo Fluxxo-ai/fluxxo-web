@@ -124,6 +124,6 @@ Los anuncios no influyen en lo que responde ChatGPT: la publicidad se muestra se
 
 ---
 
-¿Quieres estar en ChatGPT mientras tu presencia orgánica crece? En [Fluxxo](/) gestionamos campañas de [ChatGPT Ads](/chatgpt-ads/) para empresas y agencias de España y Latinoamérica, junto a [Google Ads](/agencia-google-ads/) y Meta Ads. Cuéntanos tu caso y te proponemos un plan en 48 horas.
+¿Quieres estar en ChatGPT mientras tu presencia orgánica crece? En [Fluxxo](/) gestionamos campañas de [ChatGPT Ads](/chatgpt-ads/) para empresas y agencias de España y Latinoamérica, junto a [Google Ads](/agencia-google-ads/) y Meta Ads, y trabajamos el [GEO](/agencia-geo/) y el [SEO](/agencia-seo/) para que tu marca también aparezca de forma orgánica. Cuéntanos tu caso y te proponemos un plan en 48 horas.
 
 **Fuentes:** [Aggarwal et al., "GEO: Generative Engine Optimization", KDD 2024 (arXiv)](https://arxiv.org/abs/2311.09735) · [Superlines: AI Search Statistics 2026](https://www.superlines.io/articles/ai-search-statistics/) · [Ahrefs: Qué es el GEO](https://ahrefs.com/blog/es/geo-generative-engine-optimization/) · [OpenAI: rastreadores de OpenAI](https://platform.openai.com/docs/bots) · [llms.txt](https://llmstxt.org/)
