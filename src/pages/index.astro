@@ -3,6 +3,44 @@
 import AnalyticsHead from '../components/AnalyticsHead.astro';
 import CookieConsent from '../components/CookieConsent.astro';
 // La antigua web de pymes está archivada en src/pages/_pymes.astro (no se publica; /pymes/ redirige aquí).
+import { getCollection } from 'astro:content';
+
+const latestPosts = (await getCollection('blog', ({ data }) => !data.draft))
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
+  .slice(0, 3);
+
+const faqs = [
+  {
+    q: '¿Qué hace una agencia de marketing digital?',
+    a: 'Ayuda a una empresa a conseguir clientes por internet. Puede gestionar la publicidad en plataformas como Google, Meta, LinkedIn, TikTok o ChatGPT y trabajar el posicionamiento en buscadores y en asistentes de IA. En Fluxxo nos centramos en paid media, SEO y GEO.'
+  },
+  {
+    q: '¿Cuánto cuesta una agencia de marketing digital en Barcelona?',
+    a: 'Depende de los servicios y del alcance. En publicidad trabajamos con un fee de gestión sobre la inversión, sin permanencia, y la inversión en las plataformas la pagas directamente a ellas. En SEO y GEO preparamos un presupuesto a medida. Te lo detallamos en la propuesta.'
+  },
+  {
+    q: '¿Trabajáis solo con empresas de Barcelona?',
+    a: 'No. Tenemos base en Barcelona, pero trabajamos en remoto con empresas y agencias de toda España y Latinoamérica.'
+  },
+  {
+    q: '¿Qué canal me conviene más?',
+    a: 'Depende de tu cliente y de tu objetivo. Google Ads capta a quien ya busca tu servicio, Meta Ads y TikTok Ads generan demanda, LinkedIn Ads llega a decisores B2B y ChatGPT Ads aparece en las conversaciones donde se comparan opciones. En la propuesta te recomendamos por dónde empezar.'
+  },
+  {
+    q: '¿Hacéis las creatividades, las redes sociales o la web?',
+    a: 'No. Nos centramos en la estrategia, la configuración, la medición y la optimización de campañas, y en el SEO y el GEO. Trabajamos con tus creatividades o con tu equipo creativo y te indicamos qué formatos y mensajes probar. No hacemos gestión de redes sociales orgánicas ni diseño web.'
+  },
+  {
+    q: '¿Hay permanencia?',
+    a: 'No. Trabajamos sin permanencia: si seguimos juntos es porque las campañas funcionan.'
+  }
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } }))
+};
 ---
 <!doctype html>
 <html lang="es">
@@ -72,6 +110,7 @@ import CookieConsent from '../components/CookieConsent.astro';
   ]
 }
 </script>
+<script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
 <!-- Google Analytics 4: solo tras aceptar cookies -->
 <AnalyticsHead />
 <!-- Google Tag Manager -->
@@ -151,6 +190,32 @@ nav .nav-cta:hover{background:#6fb2ff;border-color:#6fb2ff;color:#0A0A0A}
 .new{font-family:'DM Mono',monospace;font-size:11.5px;color:var(--blue);display:block;margin:-6px 0 12px}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
 .tags span{font-size:12px;color:#c9cdd4;border:1px solid var(--line);background:var(--card2);border-radius:6px;padding:4px 8px}
+
+/* TEXTO SEO, POR QUÉ, FAQ, BLOG */
+.prose{max-width:760px;margin-top:22px}
+.prose p{color:var(--soft);font-size:16px;font-weight:300;line-height:1.8;margin-bottom:16px}
+.prose strong{color:var(--bone);font-weight:500}
+.prose a,.ch-desc a,.why p a{color:var(--blue)}
+.inline-cta{display:inline-flex;margin-top:10px}
+.ch-desc{color:var(--soft);font-size:14px;font-weight:300;line-height:1.6;margin:-4px 0 14px}
+.why{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px 22px}
+.why h3{font-size:16px;font-weight:600;margin-bottom:8px}
+.why p{color:var(--soft);font-weight:300;line-height:1.7;font-size:14.5px}
+.faq{max-width:820px;margin-top:30px;display:flex;flex-direction:column;gap:10px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.faq summary{cursor:pointer;font-size:16px;font-weight:500;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";color:var(--blue);font-family:'DM Mono',monospace}
+.faq details[open] summary:after{content:"–"}
+.faq details p{color:var(--soft);font-weight:300;line-height:1.7;font-size:15px;margin-top:12px}
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:30px}
+.post{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 20px;transition:border-color .25s}
+.post:hover{border-color:rgba(77,158,255,.45)}
+.post .cat{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+.post h3{font-size:16px;font-weight:500;line-height:1.4;margin:10px 0 8px}
+.post p{color:var(--mute);font-size:13.5px;line-height:1.6}
+.more{display:inline-block;margin-top:22px;color:var(--blue);font-size:14px}
+@media(max-width:760px){.posts{grid-template-columns:1fr}}
 
 /* MARCAS */
 .lead-it{font-style:italic}
@@ -267,7 +332,7 @@ footer{border-top:1px solid var(--line);padding:50px 0 30px}
 
 <header class="hero"><div class="wrap">
   <h1>Agencia de Marketing Digital <span>en Barcelona</span></h1>
-  <p>Especialistas en Google Ads, Meta Ads y ChatGPT Ads para empresas y agencias de toda España.</p>
+  <p>Gestionamos tu publicidad online en Google Ads, Meta Ads, ChatGPT Ads, LinkedIn Ads y TikTok Ads, y tu posicionamiento SEO y GEO. Para empresas y agencias de toda España.</p>
   <p class="chan-line">Google Ads <i>·</i> Meta Ads <i>·</i> ChatGPT Ads <i>·</i> TikTok Ads <i>·</i> LinkedIn Ads <i>·</i> SEO <i>·</i> GEO</p>
   <div class="ctas"><a class="btn primary" href="#contacto">Solicitar propuesta</a><a class="btn" href="#experiencia">Ver experiencia</a></div>
   <div class="stats">
@@ -277,26 +342,38 @@ footer{border-top:1px solid var(--line);padding:50px 0 30px}
   </div>
 </div></header>
 
+<section id="que-hacemos"><div class="wrap">
+  <span class="eyebrow">Qué hacemos</span>
+  <h2>Qué hace una agencia de marketing digital en Barcelona.</h2>
+  <div class="prose">
+    <p><strong>Una agencia de marketing digital ayuda a una empresa a conseguir clientes por internet: con publicidad en plataformas como Google, Meta, LinkedIn, TikTok o ChatGPT, y con posicionamiento en buscadores y en asistentes de inteligencia artificial.</strong></p>
+    <p>En Fluxxo nos centramos en dos áreas. La primera es el <strong>paid media</strong>: diseñamos, configuramos y optimizamos campañas de <a href="/agencia-google-ads/">Google Ads</a>, <a href="/agencia-meta-ads/">Meta Ads</a>, <a href="/chatgpt-ads/">ChatGPT Ads</a>, <a href="/agencia-linkedin-ads/">LinkedIn Ads</a> y <a href="/agencia-tiktok-ads/">TikTok Ads</a>, con la medición de conversiones bien montada desde el principio. La segunda es el <strong>posicionamiento</strong>: <a href="/agencia-seo/">SEO</a> para aparecer en Google y <a href="/agencia-geo/">GEO</a> para que ChatGPT, Gemini o Perplexity conozcan y citen tu marca.</p>
+    <p>Planificamos los canales juntos: la publicidad da resultados desde el primer día y datos sobre qué funciona, y el posicionamiento construye una visibilidad que no depende de la inversión. No hacemos producción creativa, gestión de redes sociales orgánicas ni diseño web: trabajamos con tu equipo o con tus proveedores para esas partes.</p>
+    <p>Tenemos base en Barcelona y trabajamos con empresas y agencias de toda España y Latinoamérica.</p>
+    <a class="btn primary inline-cta" href="#contacto">Solicitar propuesta</a>
+  </div>
+</div></section>
+
 <section id="servicios"><div class="wrap">
   <span class="eyebrow">Canales</span>
-  <h2>Todo el ecosistema de paid media.</h2>
+  <h2>Servicios de marketing digital: paid media.</h2>
   <p class="sub">Gestionamos cada canal con estrategia propia y optimización continua basada en datos.</p>
   <div class="grid3 chs">
-    <div class="ch is-link"><h3><a class="ch-link" href="/agencia-google-ads/">Google Ads<span class="sr-only"> — agencia de Google Ads en Barcelona</span></a></h3><div class="tags"><span>Search</span><span>Display</span><span>Shopping</span><span>YouTube</span><span>Performance Max</span><span>Demand Gen</span></div></div>
-    <div class="ch is-link"><h3><a class="ch-link" href="/agencia-meta-ads/">Meta Ads<span class="sr-only"> — agencia de Facebook Ads e Instagram Ads</span></a></h3><div class="tags"><span>Conversión</span><span>Awareness</span><span>Catálogo</span><span>Remarketing</span><span>Lead Ads</span></div></div>
-    <div class="ch is-link"><h3><a class="ch-link" href="/chatgpt-ads/">ChatGPT Ads<span class="sr-only"> — agencia de ChatGPT Ads en España</span></a></h3><span class="new">↗ Nuevo en España</span><div class="tags"><span>Banner nativo</span><span>Segmentación por contexto</span><span>Early access</span></div></div>
-    <div class="ch is-link"><h3><a class="ch-link" href="/agencia-tiktok-ads/">TikTok Ads<span class="sr-only"> — agencia de TikTok Ads</span></a></h3><div class="tags"><span>In-Feed</span><span>TopView</span><span>Spark Ads</span><span>Branded Hashtag</span></div></div>
-    <div class="ch is-link"><h3><a class="ch-link" href="/agencia-linkedin-ads/">LinkedIn Ads<span class="sr-only"> — agencia de LinkedIn Ads para B2B</span></a></h3><div class="tags"><span>Sponsored Content</span><span>Lead Gen Forms</span><span>Message Ads</span><span>Segmentación por cargo</span></div></div>
+    <div class="ch is-link"><h3><a class="ch-link" href="/agencia-google-ads/">Google Ads<span class="sr-only"> — agencia de Google Ads en Barcelona</span></a></h3><p class="ch-desc">Captamos a quien ya busca tu servicio con Search, Shopping y Performance Max.</p><div class="tags"><span>Search</span><span>Display</span><span>Shopping</span><span>YouTube</span><span>Performance Max</span><span>Demand Gen</span></div></div>
+    <div class="ch is-link"><h3><a class="ch-link" href="/agencia-meta-ads/">Meta Ads<span class="sr-only"> — agencia de Facebook Ads e Instagram Ads</span></a></h3><p class="ch-desc">Generamos demanda y leads en Facebook e Instagram, con remarketing y catálogo.</p><div class="tags"><span>Conversión</span><span>Awareness</span><span>Catálogo</span><span>Remarketing</span><span>Lead Ads</span></div></div>
+    <div class="ch is-link"><h3><a class="ch-link" href="/chatgpt-ads/">ChatGPT Ads<span class="sr-only"> — agencia de ChatGPT Ads en España</span></a></h3><span class="new">↗ Nuevo en España</span><p class="ch-desc">Anuncios en las conversaciones donde tus clientes comparan opciones.</p><div class="tags"><span>Banner nativo</span><span>Segmentación por contexto</span><span>Ads Manager</span></div></div>
+    <div class="ch is-link"><h3><a class="ch-link" href="/agencia-tiktok-ads/">TikTok Ads<span class="sr-only"> — agencia de TikTok Ads</span></a></h3><p class="ch-desc">Llegamos a nuevas audiencias con vídeo vertical y campañas de conversión.</p><div class="tags"><span>In-Feed</span><span>TopView</span><span>Spark Ads</span><span>Remarketing</span></div></div>
+    <div class="ch is-link"><h3><a class="ch-link" href="/agencia-linkedin-ads/">LinkedIn Ads<span class="sr-only"> — agencia de LinkedIn Ads para B2B</span></a></h3><p class="ch-desc">Llegamos a decisores B2B por cargo, sector y empresa.</p><div class="tags"><span>Sponsored Content</span><span>Lead Gen Forms</span><span>Message Ads</span><span>Segmentación por cargo</span></div></div>
   </div>
 </div></section>
 
 <section id="posicionamiento"><div class="wrap">
   <span class="eyebrow">Posicionamiento</span>
-  <h2>Visibilidad en Google y en la IA.</h2>
+  <h2>Posicionamiento SEO y GEO: visibilidad en Google y en la IA.</h2>
   <p class="sub">Además del paid media, trabajamos tu posicionamiento orgánico: SEO para aparecer en Google y GEO para que las IA generativas conozcan y mencionen tu marca.</p>
   <div class="grid2">
-    <div class="ch is-link"><h3><a class="ch-link" href="/agencia-seo/">SEO<span class="sr-only"> — agencia SEO en Barcelona</span></a></h3><div class="tags"><span>Auditoría SEO</span><span>SEO técnico</span><span>Contenido</span><span>Link building</span><span>Medición</span></div></div>
-    <div class="ch is-link"><h3><a class="ch-link" href="/agencia-geo/">GEO<span class="sr-only"> — optimización para ChatGPT, Gemini y Perplexity</span></a></h3><div class="tags"><span>ChatGPT</span><span>Gemini</span><span>Perplexity</span><span>Google AI Overviews</span><span>Datos estructurados</span><span>Citas y menciones</span></div></div>
+    <div class="ch is-link"><h3><a class="ch-link" href="/agencia-seo/">SEO<span class="sr-only"> — agencia SEO en Barcelona</span></a></h3><p class="ch-desc">Posicionamos tu web en Google con SEO técnico, contenido y autoridad.</p><div class="tags"><span>Auditoría SEO</span><span>SEO técnico</span><span>Contenido</span><span>Link building</span><span>Medición</span></div></div>
+    <div class="ch is-link"><h3><a class="ch-link" href="/agencia-geo/">GEO<span class="sr-only"> — optimización para ChatGPT, Gemini y Perplexity</span></a></h3><p class="ch-desc">Trabajamos para que las IA conozcan tu marca y la citen en sus respuestas.</p><div class="tags"><span>ChatGPT</span><span>Gemini</span><span>Perplexity</span><span>Google AI Overviews</span><span>Datos estructurados</span><span>Citas y menciones</span></div></div>
   </div>
 </div></section>
 
@@ -307,6 +384,18 @@ footer{border-top:1px solid var(--line);padding:50px 0 30px}
 </div>
   <div class="marquee"><div class="track"><img src="/logos/marcas/lidl.png" alt="Lidl" style="height:54px"><img src="/logos/marcas/tous.png" alt="Tous" style="height:32px"><img src="/logos/marcas/isdin.png" alt="ISDIN" style="height:28px"><img src="/logos/marcas/mediamarkt.png" alt="MediaMarkt" style="height:30px"><img src="/logos/marcas/renfe.png" alt="Renfe" style="height:36px"><img src="/logos/marcas/porcelanosa.png" alt="Porcelanosa" style="height:24px"><img src="/logos/marcas/barcelona.png" alt="Ajuntament de Barcelona" style="height:34px"><img src="/logos/marcas/circuit-barcelona-catalunya.png" alt="Circuit de Barcelona-Catalunya" style="height:56px"><img src="/logos/marcas/gaes.png" alt="GAES" style="height:34px"><img src="/logos/marcas/macba.png" alt="MACBA" style="height:50px"><img src="/logos/marcas/delonghi.png" alt="De'Longhi" style="height:30px"><img src="/logos/marcas/gen-builders.png" alt="Gen Builders" style="height:40px"><img src="/logos/marcas/prisma-padel.png" alt="Prisma Padel" style="height:44px"><img src="/logos/marcas/clinica-dental-floridablanca.png" alt="Clínica Dental Floridablanca" style="height:36px"><img src="/logos/marcas/lidl.png" alt="" style="height:54px" aria-hidden="true"><img src="/logos/marcas/tous.png" alt="" style="height:32px" aria-hidden="true"><img src="/logos/marcas/isdin.png" alt="" style="height:28px" aria-hidden="true"><img src="/logos/marcas/mediamarkt.png" alt="" style="height:30px" aria-hidden="true"><img src="/logos/marcas/renfe.png" alt="" style="height:36px" aria-hidden="true"><img src="/logos/marcas/porcelanosa.png" alt="" style="height:24px" aria-hidden="true"><img src="/logos/marcas/barcelona.png" alt="" style="height:34px" aria-hidden="true"><img src="/logos/marcas/circuit-barcelona-catalunya.png" alt="" style="height:56px" aria-hidden="true"><img src="/logos/marcas/gaes.png" alt="" style="height:34px" aria-hidden="true"><img src="/logos/marcas/macba.png" alt="" style="height:50px" aria-hidden="true"><img src="/logos/marcas/delonghi.png" alt="" style="height:30px" aria-hidden="true"><img src="/logos/marcas/gen-builders.png" alt="" style="height:40px" aria-hidden="true"><img src="/logos/marcas/prisma-padel.png" alt="" style="height:44px" aria-hidden="true"><img src="/logos/marcas/clinica-dental-floridablanca.png" alt="" style="height:36px" aria-hidden="true"></div></div>
 </section>
+
+<section id="por-que"><div class="wrap">
+  <span class="eyebrow">Por qué Fluxxo</span>
+  <h2>Por qué elegir Fluxxo como agencia de marketing digital.</h2>
+  <div class="grid2">
+    <div class="why"><h3>Especialistas en paid media</h3><p>Más de 8 años de experiencia gestionando campañas, con un método claro: estructura, medición fiable y optimización semanal.</p></div>
+    <div class="why"><h3>Experiencia real en ChatGPT Ads</h3><p>Gestionamos campañas en ChatGPT Ads en España y compartimos lo que aprendemos en nuestro <a href="/blog/">blog</a>.</p></div>
+    <div class="why"><h3>Publicidad y posicionamiento en un solo equipo</h3><p>Paid media, SEO y GEO planificados juntos, para que cada canal aproveche los datos de los demás.</p></div>
+    <div class="why"><h3>Sin permanencia y en marca blanca</h3><p>Trabajamos sin permanencia, con empresas que tienen equipo de marketing y con agencias que necesitan un partner bajo su marca.</p></div>
+  </div>
+  <a class="btn primary inline-cta" href="#contacto" style="margin-top:28px">Solicitar propuesta</a>
+</div></section>
 
 <section id="para-quien"><div class="wrap">
   <span class="eyebrow">Para quién</span>
@@ -356,11 +445,32 @@ footer{border-top:1px solid var(--line);padding:50px 0 30px}
   </div>
 </div></section>
 
+<section id="preguntas"><div class="wrap">
+  <span class="eyebrow">Preguntas frecuentes</span>
+  <h2>Preguntas frecuentes sobre nuestra agencia de marketing digital.</h2>
+  <div class="faq">
+    {faqs.map((f) => (
+      <details><summary>{f.q}</summary><p>{f.a}</p></details>
+    ))}
+  </div>
+</div></section>
+
+<section id="blog"><div class="wrap">
+  <span class="eyebrow">Blog</span>
+  <h2>Últimos artículos.</h2>
+  <div class="posts">
+    {latestPosts.map((p) => (
+      <a class="post" href={`/blog/${p.id}/`}><span class="cat">{p.data.category}</span><h3>{p.data.title}</h3><p>{p.data.readTime}</p></a>
+    ))}
+  </div>
+  <a class="more" href="/blog/">Ver todos los artículos →</a>
+</div></section>
+
 <footer><div class="wrap">
   <div class="fgrid">
     <div>
       <a class="brand" href="#top" aria-label="Fluxxo"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true"><path d="M3 13C3 7.5 6.8 3 13 3" stroke="#4D9EFF" stroke-width="2.2" stroke-linecap="round"/><path d="M3 13C3 18.5 6.8 23 13 23" stroke="#4D9EFF" stroke-width="2.2" stroke-linecap="round"/><path d="M13 3C18.5 3 21.5 7.5 21.5 13C21.5 18.5 18.5 23 13 23" stroke="#4D9EFF" stroke-width="2.2" stroke-linecap="round"/><circle cx="21.5" cy="13" r="2.5" fill="#4D9EFF"/></svg><span class="wordmark">flu<em>xx</em>o</span></a>
-      <p>Agencia de paid media, SEO y GEO para empresas y agencias en España.</p>
+      <p>Agencia de marketing digital en Barcelona: paid media, SEO y GEO para empresas y agencias de toda España.</p>
       <div class="social">
         <a href="https://www.linkedin.com/company/fluxxoai" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
         <a href="https://www.instagram.com/fluxxoai" target="_blank" rel="noopener" aria-label="Instagram">ig</a>
